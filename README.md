@@ -28,7 +28,7 @@ Instalación: `ln -s "$PWD/bin/seed" /usr/local/bin/seed` (o un alias de shell).
 
 ```bash
 cp .env.example .env        # completar OPENLMIS_PASSWORD y credenciales
-docker compose -f docker-compose.seed.yml build
+docker compose -f docker-compose.seed.yml build seeder   # nombrar el servicio: está tras el profile cli
 seed check dev
 ```
 
