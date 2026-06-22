@@ -14,11 +14,15 @@ WORKDIR /build
 COPY --from=source /src /build
 RUN gradle clean assemble
 
-# ── Etapa 3: runtime con Node (wrapper) + JRE (motor) en una sola imagen ──
+# ── JRE 8 para el runtime: el motor es Spring Boot 1.5 (Spring 4.3 + CGLIB).
+#     En Java 16+ CGLIB rompe (no "opens java.lang"). Java 8 lo corre nativo.
+FROM eclipse-temurin:8-jre-jammy AS jre8
+
+# ── Etapa 3: runtime con Node (wrapper) + JRE 8 (motor) en una sola imagen ──
 FROM node:20-bookworm-slim
-RUN apt-get update \
- && apt-get install -y --no-install-recommends default-jre-headless \
- && rm -rf /var/lib/apt/lists/*
+COPY --from=jre8 /opt/java/openjdk /opt/java/openjdk
+ENV JAVA_HOME=/opt/java/openjdk
+ENV PATH="${JAVA_HOME}/bin:${PATH}"
 WORKDIR /app
 
 COPY package*.json ./
