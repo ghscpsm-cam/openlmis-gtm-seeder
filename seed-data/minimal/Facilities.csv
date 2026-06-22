@@ -1,2 +1,2 @@
-code,name,type,geographicZone
-SEED-F001,Seed Test Bodega Central,SEED-WH,GT
+code,name,type,geographicZone,active,enabled
+SEED-F001,Seed Test Bodega Central,SEED-WH,GT,true,true
