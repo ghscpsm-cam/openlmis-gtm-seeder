@@ -5,20 +5,35 @@ function timestampForFile() {
   return new Date().toISOString().replace(/[:.]/g, '').replace('T', '_');
 }
 
-// Heurística inicial para clasificar la salida del motor (texto plano).
-// TODO: afinar el parser contra la salida real del jar una vez que se ejecute end-to-end.
-function extractErrorLines(engineResult) {
-  if (!engineResult) return [];
-  const text = `${engineResult.stdout}\n${engineResult.stderr}`;
-  return text.split(/\r?\n/).filter(l => /error|exception|failed|fail\b/i.test(l) && l.trim().length > 0);
+// Parser de la salida del motor (log de Spring Boot, texto plano).
+// Cuenta solo líneas de nivel ERROR reales (`... ERROR 17 --- ...`) e incluye el detalle
+// (message/messageKey/Caused by) que las sigue, hasta el próximo registro con timestamp.
+// Las WARN (p.ej. "will not be processed due to missing file") NO cuentan como error.
+function extractEngineErrors(engineResult) {
+  if (!engineResult) return { count: 0, lines: [] };
+  const all = `${engineResult.stdout}\n${engineResult.stderr}`.split(/\r?\n/);
+  const lines = [];
+  let count = 0;
+  for (let i = 0; i < all.length; i += 1) {
+    const isError = / ERROR \d+ ---/.test(all[i]);
+    const isFatal = /Application startup failed|BUILD FAILED/i.test(all[i]);
+    if (!isError && !isFatal) continue;
+    count += 1;
+    lines.push(all[i].replace(/\s+$/, ''));
+    for (let j = i + 1; j < all.length && j < i + 8; j += 1) {
+      if (/^\d{4}-\d{2}-\d{2} /.test(all[j])) break;   // siguiente registro de log
+      if (all[j].trim()) lines.push(`    ${all[j].trim()}`);
+    }
+  }
+  return { count, lines };
 }
 
 export function writeReport({ config, env, set, validation, engineResult, startedAt, logFile }) {
   fs.mkdirSync(config.paths.processed, { recursive: true });
   fs.mkdirSync(config.paths.rejected, { recursive: true });
 
-  const errorLines = extractErrorLines(engineResult);
-  const success = !!engineResult && engineResult.code === 0 && errorLines.length === 0;
+  const { count: errorCount, lines: errorLines } = extractEngineErrors(engineResult);
+  const success = !!engineResult && engineResult.code === 0 && errorCount === 0;
   const destDir = success ? config.paths.processed : config.paths.rejected;
 
   const stamp = timestampForFile();
@@ -38,6 +53,7 @@ export function writeReport({ config, env, set, validation, engineResult, starte
   lines.push(`Validación estructural: ${validation.ok ? 'OK' : 'CON ERRORES'}`);
   if (engineResult) {
     lines.push(`Motor exit code: ${engineResult.code}`);
+    lines.push(`Entidades con error (motor): ${errorCount}`);
     lines.push(`Resultado: ${success ? 'OK' : 'CON ERRORES'}`);
   } else {
     lines.push('Motor: no ejecutado');
@@ -62,5 +78,5 @@ export function writeReport({ config, env, set, validation, engineResult, starte
 
   const summaryPath = path.join(destDir, `summary_${set}_${env}_${stamp}.txt`);
   fs.writeFileSync(summaryPath, lines.join('\n') + '\n');
-  return { success, summaryPath, snapDir, errorLines };
+  return { success, summaryPath, snapDir, errorLines, errorCount };
 }

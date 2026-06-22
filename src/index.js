@@ -119,7 +119,7 @@ async function cmdImport(env, set, options) {
   consoleInfo('Resumen');
   consoleInfo(`  Motor exit code: ${engineResult.code}`);
   consoleInfo(`  Resultado: ${report.success ? 'OK' : 'CON ERRORES'}`);
-  if (report.errorLines.length) consoleInfo(`  Errores detectados: ${report.errorLines.length}`);
+  if (report.errorCount) consoleInfo(`  Entidades con error: ${report.errorCount}`);
   consoleInfo(`  Snapshot: ${report.snapDir}`);
   consoleInfo(`  Summary: ${report.summaryPath}`);
   consoleInfo(`  Log: ${logger.logFile}`);
