@@ -10,3 +10,4 @@ data/logs/*
 !data/processed/.gitkeep
 !data/rejected/.gitkeep
 !data/logs/.gitkeep
+build.log
