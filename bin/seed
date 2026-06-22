@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Launcher fino: hace que `seed <verbo> <params>` se sienta como el importer.
+# Por debajo es `docker compose run --rm seeder <verbo>`, igual que el importer.
+#   seed check dev
+#   seed dry-run minimal
+#   seed import dev minimal
+#   seed template Facilities
+set -euo pipefail
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$SCRIPT_DIR"
+exec docker compose -f docker-compose.seed.yml run --rm seeder "$@"

@@ -1,0 +1,21 @@
+{
+  "name": "openlmis-seeder",
+  "version": "0.1.0",
+  "description": "Wrapper operativo (estilo importer) para sembrar datos maestros en OpenLMIS usando openlmis-refdata-seed como motor",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "openlmis-seeder": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "lint:syntax": "for file in src/*.js; do node --check \"$file\"; done"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "commander": "^12.1.0",
+    "csv-parse": "^5.6.0",
+    "pino": "^9.6.0",
+    "zod": "^3.24.1"
+  }
+}

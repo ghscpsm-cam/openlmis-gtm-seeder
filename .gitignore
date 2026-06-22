@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.env
+.env.dev
+.env.test
+*.jar
+data/processed/*
+data/rejected/*
+data/logs/*
+!data/processed/.gitkeep
+!data/rejected/.gitkeep
+!data/logs/.gitkeep

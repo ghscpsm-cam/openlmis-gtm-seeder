@@ -1,0 +1,16 @@
+services:
+  seeder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SEED_COMMIT: ${SEED_COMMIT:-14730436363895c638071a16aed8fa53e7097519}
+    image: openlmis-seed
+    container_name: openlmis-seed
+    env_file: .env
+    volumes:
+      - ./seed-data:/seed-data:ro   # CSV + mappings (institucionales en la Capa Platform)
+      - ./data:/data                # processed / rejected / logs
+    network_mode: host
+    profiles:
+      - cli

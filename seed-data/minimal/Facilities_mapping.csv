@@ -1,0 +1,7 @@
+from,to,type,entityName,defaultValue
+code,code,DIRECT,,
+name,name,DIRECT,,
+type,type,TO_OBJECT_BY_CODE,FacilityType,
+geographicZone,geographicZone,TO_OBJECT_BY_CODE,GeographicZone,
+,active,USE_DEFAULT,,true
+,enabled,USE_DEFAULT,,true
