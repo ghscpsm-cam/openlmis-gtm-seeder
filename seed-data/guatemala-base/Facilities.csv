@@ -1,0 +1,497 @@
+code,name,description,type,geographicZone,active,enabled,goLiveDate,isSdp
+BCA00001,Bodega Central Departamento de Almacén,Bodega Central Departamento de Almacén Dirección Administrativa,bada_adm,gtm,true,true,2026-01-01,false
+BCB00001,Bodega Central DABMA,"Bodega central Departamento de Almacenaje de Biológicos, Medicamentos y Afines",bod_cen,gtm,true,true,2026-01-01,false
+BCM00002,Bodega Central de Medicamentos,Bodega Central de Medicamentos,bod_cen,gtm,true,true,2026-01-01,false
+BCS00003,Bodega Central de Suministros,Bodega Central de Suministros,bod_cen,gtm,true,true,2026-01-01,false
+BCD00004,Bodega Central de Donaciones,Bodega Central de Donaciones,bod_cen,gtm,true,true,2026-01-01,false
+BDAV00001,DDRISS Alta Verapaz,Bodega DDRISS Alta Verapaz,bod_ddriss,alta-verapaz,true,true,2026-01-01,true
+BDBV00002,DDRISS Baja Verapaz,Bodega DDRISS Baja Verapaz,bod_ddriss,baja-verapaz,true,true,2026-01-01,true
+BDCM00003,DDRISS Chimaltenango,Bodega DDRISS Chimaltenango,bod_ddriss,chimaltenango,true,true,2026-01-01,true
+BDCQ00004,DDRISS Chiquimula,Bodega DDRISS Chiquimula,bod_ddriss,chiquimula,true,true,2026-01-01,true
+BDEP0005,DDRISS El Progreso,Bodega DDRISS El Progreso,bod_ddriss,el-progreso,true,true,2026-01-01,true
+BDES0006,DDRISS Escuintla,Bodega DDRISS Escuintla,bod_ddriss,escuintla,true,true,2026-01-01,true
+BDGC0007,DDRISS Guatemala Central,Bodega DDRISS Guatemala Central,bod_ddriss,guatemala,true,true,2026-01-01,true
+BDGN0008,DDRISS Guatemala Noroccidente,Bodega DDRISS Guatemala Noroccidente,bod_ddriss,guatemala,true,true,2026-01-01,true
+BDGN0009,DDRISS Guatemala Nororiente,Bodega DDRISS Guatemala Nororiente,bod_ddriss,guatemala,true,true,2026-01-01,true
+BDGS00010,DDRISS Guatemala Sur,Bodega DDRISS Guatemala Sur,bod_ddriss,guatemala,true,true,2026-01-01,true
+BDHU00011,DDRISS Huehuetenango,Bodega DDRISS Huehuetenango,bod_ddriss,huehuetenango,true,true,2026-01-01,true
+BDIZ00012,DDRISS Izabal,Bodega DDRISS Izabal,bod_ddriss,izabal,true,true,2026-01-01,true
+BDJA00013,DDRISS Jalapa,Bodega DDRISS Jalapa,bod_ddriss,jalapa,true,true,2026-01-01,true
+BDJU00014,DDRISS Jutiapa,Bodega DDRISS Jutiapa,bod_ddriss,jutiapa,true,true,2026-01-01,true
+BDPN00015,DDRISS Petén Norte,Bodega DDRISS Petén Norte,bod_ddriss,peten,true,true,2026-01-01,true
+BDPS00016,DDRISS Petén Sur Occidente,Bodega DDRISS Petén Sur Occidente,bod_ddriss,peten,true,true,2026-01-01,true
+BDPS00017,DDRISS Petén Sur Oriente,Bodega DDRISS Petén Sur Oriente,bod_ddriss,peten,true,true,2026-01-01,true
+BDQU00018,DDRISS Quetzaltenango,Bodega DDRISS Quetzaltenango,bod_ddriss,quetzaltenango,true,true,2026-01-01,true
+BDQI00019,DDRISS Quiché,Bodega DDRISS Quiché,bod_ddriss,quiche,true,true,2026-01-01,true
+BDRE00020,DDRISS Retalhuleu,Bodega DDRISS Retalhuleu,bod_ddriss,retalhuleu,true,true,2026-01-01,true
+BDSA00021,DDRISS Sacatepéquez,Bodega DDRISS Sacatepéquez,bod_ddriss,sacatepequez,true,true,2026-01-01,true
+BDSM00022,DDRISS San Marcos,Bodega DDRISS San Marcos,bod_ddriss,san-marcos,true,true,2026-01-01,true
+BDSR00023,DDRISS Santa Rosa,Bodega DDRISS Santa Rosa,bod_ddriss,santa-rosa,true,true,2026-01-01,true
+BDSO00024,DDRISS Sololá,Bodega DDRISS Sololá,bod_ddriss,solola,true,true,2026-01-01,true
+BDSU00025,DDRISS Suchitepéquez,Bodega DDRISS Suchitepéquez,bod_ddriss,suchitepequez,true,true,2026-01-01,true
+BDTO00026,DDRISS Totonicapán,Bodega DDRISS Totonicapán,bod_ddriss,totonicapan,true,true,2026-01-01,true
+BDZA00027,DDRISS Zacapa,Bodega DDRISS Zacapa,bod_ddriss,zacapa,true,true,2026-01-01,true
+BDIX00028,DDRISS Ixcán,Bodega DDRISS Ixcán,bod_ddriss,quiche,true,true,2026-01-01,true
+BDXI00029,DDRISS Ixil,Bodega DDRISS Ixil,bod_ddriss,quiche,true,true,2026-01-01,true
+BHGSD00001,Hospital General San Juan de Dios,Bodega Hospital General San Juan de Dios,bod_hosp,guatemala,true,true,2026-01-01,true
+BHROO00002,Hospital Roosevelt,Bodega Hospital Roosevelt,bod_hosp,guatemala,true,true,2026-01-01,true
+BHJVA00003,Hospital Nacional de Ortopedia y Rehabilitación Dr. Jorge Von Ahn,Bodega Hospital Nacional de Ortopedia y Rehabilitación Dr. Jorge Von Ahn,bod_hosp,guatemala,true,true,2026-01-01,true
+BHDFM00004,Hospital Nacional de Salud Mental Dr. Federico Mora,Bodega Hospital Nacional de Salud Mental Dr. Federico Mora,bod_hosp,guatemala,true,true,2026-01-01,true
+BHRER00005,Hospital de Referencia Nacional de Enfermedades Respiratorias,Bodega Hospital de Referencia Nacional de Enfermedades Respiratorias,bod_hosp,guatemala,true,true,2026-01-01,true
+BHIIR00006,Hospital Infantil de Infectología y Rehabilitación,Bodega Hospital Infantil de Infectología y Rehabilitación,bod_hosp,guatemala,true,true,2026-01-01,true
+BHNAM00007,Hospital Nacional de Amatitlán,Bodega Hospital Nacional de Amatitlán,bod_hosp,guatemala,true,true,2026-01-01,true
+BHNVN00008,Hospital Nacional de Especialidades Quirúrgicas de Villa Nueva,Bodega Hospital Nacional de Villa Nueva,bod_hosp,guatemala,true,true,2026-01-01,true
+BHPDB00009,Hospital Pedro de Bethancourt,Bodega Hospital Pedro de Bethancourt,bod_hosp,sacatepequez,true,true,2026-01-01,true
+BHFRC00010,Hogar de Ancianos Fray Rodrigo de la Cruz,Bodega Hogar de Ancianos Fray Rodrigo de la Cruz,bod_hosp,sacatepequez,true,true,2026-01-01,true
+BHRCU00011,Hospital Regional de Cuilapa,Bodega Hospital Regional de Cuilapa,bod_hosp,santa-rosa,true,true,2026-01-01,true
+BHRES00012,Hospital Regional de Escuintla,Bodega Hospital Regional de Escuintla,bod_hosp,escuintla,true,true,2026-01-01,true
+BHTIQ00013,Hospital de Tiquisate,Bodega Hospital de Tiquisate,bod_hosp,escuintla,true,true,2026-01-01,true
+BHSLC00014,Hospital Maternoneonatal de Santa Lucía Cotzumalguapa,Bodega Hospital Maternoneonatal de Santa Lucía Cotzumalguapa,bod_hosp,escuintla,true,true,2026-01-01,true
+BHROC00015,Hospital Regional de Occidente,Bodega Hospital Regional de Occidente,bod_hosp,quetzaltenango,true,true,2026-01-01,true
+BHERR00016,Hospital de Especialidades Rodolfo Robles,Bodega Hospital de Especialidades Rodolfo Robles,bod_hosp,quetzaltenango,true,true,2026-01-01,true
+BHRCO00017,Hospital Regional de Cobán,Bodega Hospital Regional de Cobán,bod_hosp,alta-verapaz,true,true,2026-01-01,true
+BHRZA00018,Hospital Regional de Zacapa,Bodega Hospital Regional de Zacapa,bod_hosp,zacapa,true,true,2026-01-01,true
+BHNCQ00019,Hospital de Chiquimula,Bodega Hospital Nacional de Chiquimula,bod_hosp,chiquimula,true,true,2026-01-01,true
+BHNJA00020,Hospital Nacional de Jalapa,Bodega Hospital Nacional de Jalapa,bod_hosp,jalapa,true,true,2026-01-01,true
+BHNJU00021,Hospital Nacional de Jutiapa,Bodega Hospital Nacional de Jutiapa,bod_hosp,jutiapa,true,true,2026-01-01,true
+BHNEP00022,Hospital Nacional de El Progreso,Bodega Hospital Nacional de El Progreso,bod_hosp,el-progreso,true,true,2026-01-01,true
+BHNSO00023,Hospital Departamental de Sololá,Bodega Hospital Nacional de Sololá,bod_hosp,solola,true,true,2026-01-01,true
+BHNTO00024,Hospital Departamental de Totonicapán,Bodega Hospital Nacional de Totonicapán,bod_hosp,totonicapan,true,true,2026-01-01,true
+BHNHU00025,Hospital Nacional de Huehuetenango,Bodega Hospital Nacional de Huehuetenango,bod_hosp,huehuetenango,true,true,2026-01-01,true
+BHNSM00026,Hospital Nacional de San Marcos,Bodega Hospital Nacional de San Marcos,bod_hosp,san-marcos,true,true,2026-01-01,true
+BHNMA00027,Hospital Nacional de Malacatán,Bodega Hospital Nacional de Malacatán,bod_hosp,san-marcos,true,true,2026-01-01,true
+BHNCO00028,Hospital Nacional de Coatepeque,Bodega Hospital Nacional de Coatepeque,bod_hosp,quetzaltenango,true,true,2026-01-01,true
+BHNQU00029,Hospital Regional de El Quiché,Bodega Hospital Nacional de Quiché,bod_hosp,quiche,true,true,2026-01-01,true
+BHNNE00030,Hospital de Nebaj,Bodega Hospital Nacional de Nebaj,bod_hosp,quiche,true,true,2026-01-01,true
+BHNSA00031,Hospital Nacional de Salamá,Bodega Hospital Nacional de Salamá,bod_hosp,baja-verapaz,true,true,2026-01-01,true
+BHRAB00032,Hospital de Rabinal,Bodega Hospital de Rabinal,bod_hosp,baja-verapaz,true,true,2026-01-01,true
+BHNMZ00033,Hospital de Mazatenango,Bodega Hospital Nacional de Mazatenango,bod_hosp,suchitepequez,true,true,2026-01-01,true
+BHNRE00034,Hospital de Retalhuleu,Bodega Hospital Nacional de Retalhuleu,bod_hosp,retalhuleu,true,true,2026-01-01,true
+BHNSY00035,Hospital Distrital de Sayaxché,Bodega Hospital Nacional de Sayaxché,bod_hosp,peten,true,true,2026-01-01,true
+BHNMM00036,Hospital Nacional de Melchor de Mencos,Bodega Hospital Nacional de Melchor de Mencos,bod_hosp,peten,true,true,2026-01-01,true
+BHNPO00037,Hospital de Poptún,Bodega Hospital Nacional de Poptún,bod_hosp,peten,true,true,2026-01-01,true
+BHNLT00038,Hospital de La Tinta,Bodega Hospital Nacional de La Tinta,bod_hosp,alta-verapaz,true,true,2026-01-01,true
+BHUSP00039,Hospital de Uspantán,Bodega Hospital de Uspantán,bod_hosp,quiche,true,true,2026-01-01,true
+BHNJO00040,Hospital de Joyabaj,Bodega Hospital Nacional de Joyabaj,bod_hosp,quiche,true,true,2026-01-01,true
+BHNBA00041,Hospital de Barillas,Bodega Hospital Nacional de Barillas,bod_hosp,huehuetenango,true,true,2026-01-01,true
+BHSPN00042,Hospital Nacional de San Pedro Necta,Bodega Hospital Nacional de San Pedro Necta,bod_hosp,huehuetenango,true,true,2026-01-01,true
+BHNSB00043,Hospital Nacional de San Benito,Bodega Hospital Nacional de San Benito,bod_hosp,peten,true,true,2026-01-01,true
+BHAJG00044,Hospital de la Amistad Japón Guatemala,Bodega Hospital de la Amistad Japón Guatemala,bod_hosp,izabal,true,true,2026-01-01,true
+BHIEM00045,Hospital Infantil Elisa Martínez,Bodega Hospital Infantil Elisa Martínez,bod_hosp,izabal,true,true,2026-01-01,true
+BHSBI00046,Hospital de Santa Bárbara,Bodega Hospital de Santa Bárbara,bod_hosp,izabal,true,true,2026-01-01,true
+BHNFB00047,Hospital de Fray Bartolomé de las Casas,Bodega Hospital Nacional de Fray Bartolomé de las Casas,bod_hosp,alta-verapaz,true,true,2026-01-01,true
+BHNCM00048,Hospital Nacional de Chimaltenango,Bodega Hospital Nacional de Chimaltenango,bod_hosp,chimaltenango,true,true,2026-01-01,true
+BHGTG00049,Hospital General Tipo I de Tecpán Guatemala,Bodega Hospital General Tipo I de Tecpán Guatemala,bod_hosp,chimaltenango,true,true,2026-01-01,true
+BDIAV00001,Distrito Cobán,Bodega Distrito Cobán,bod_dist,alta-verapaz-coban,true,true,2026-01-01,true
+BDIAV00002,Distrito San Pedro Carchá,Bodega Distrito San Pedro Carchá,bod_dist,alta-verapaz-san-pedro-carcha,true,true,2026-01-01,true
+BDIAV00003,Distrito Chisec,Bodega Distrito Chisec,bod_dist,alta-verapaz-chisec,true,true,2026-01-01,true
+BDIAV00004,Distrito Raxruhá,Bodega Distrito Raxruhá,bod_dist,alta-verapaz-raxruha,true,true,2026-01-01,true
+BDIAV00005,Distrito Fray Bartolomé de las Casas,Bodega Distrito Fray Bartolomé de las Casas,bod_dist,alta-verapaz-fray-bartolome-de-las-casas,true,true,2026-01-01,true
+BDIAV00006,Distrito Senahú,Bodega Distrito Senahú,bod_dist,alta-verapaz-senahu,true,true,2026-01-01,true
+BDIAV00007,Distrito Cahabón,Bodega Distrito Cahabón,bod_dist,alta-verapaz-santa-maria-cahabon,true,true,2026-01-01,true
+BDIAV00008,Distrito La Tinta,Bodega Distrito La Tinta,bod_dist,alta-verapaz-santa-catalina-la-tinta,true,true,2026-01-01,true
+BDIAV00009,Distrito Tucurú,Bodega Distrito Tucurú,bod_dist,alta-verapaz-san-miguel-tucuru,true,true,2026-01-01,true
+BDIAV00010,Distrito Panzós,Bodega Distrito Panzós,bod_dist,alta-verapaz-panzos,true,true,2026-01-01,true
+BDIAV00011,Distrito Lanquín,Bodega Distrito Lanquín,bod_dist,alta-verapaz-san-agustin-lanquin,true,true,2026-01-01,true
+BDIAV00012,Distrito Campur,Bodega Distrito Campur,bod_dist,alta-verapaz-san-pedro-carcha,true,true,2026-01-01,true
+BDIAV00013,Distrito San Juan Chamelco,Bodega Distrito San Juan Chamelco,bod_dist,alta-verapaz-san-juan-chamelco,true,true,2026-01-01,true
+BDIAV00014,Distrito Tamahú,Bodega Distrito Tamahú,bod_dist,alta-verapaz-tamahu,true,true,2026-01-01,true
+BDIAV00015,Distrito Telemán,Bodega Distrito Telemán,bod_dist,alta-verapaz-panzos,true,true,2026-01-01,true
+BDIAV00016,Distrito Chahal,Bodega Distrito Chahal,bod_dist,alta-verapaz-chahal,true,true,2026-01-01,true
+BDIAV00017,Distrito San Cristobal Verapaz,Bodega Distrito San Cristobal Verapaz,bod_dist,alta-verapaz-san-cristobal-verapaz,true,true,2026-01-01,true
+BDIAV00018,Distrito Tactic,Bodega Distrito Tactic,bod_dist,alta-verapaz-tactic,true,true,2026-01-01,true
+BDIAV00019,Distrito Santa Cruz Verapaz,Bodega Distrito Santa Cruz Verapaz,bod_dist,alta-verapaz-santa-cruz-verapaz,true,true,2026-01-01,true
+BDIBV00001,Distrito Salamá,Bodega Distrito Salamá,bod_dist,baja-verapaz-salama,true,true,2026-01-01,true
+BDIBV00002,Distrito Rabinal,Bodega Distrito Rabinal,bod_dist,baja-verapaz-rabinal,true,true,2026-01-01,true
+BDIBV00003,Distrito Cubulco,Bodega Distrito Cubulco,bod_dist,baja-verapaz-cubulco,true,true,2026-01-01,true
+BDIBV00004,Distrito Purulhá,Bodega Distrito Purulhá,bod_dist,baja-verapaz-purulha,true,true,2026-01-01,true
+BDIBV00005,Distrito Granados,Bodega Distrito Granados,bod_dist,baja-verapaz-granados,true,true,2026-01-01,true
+BDIBV00006,Distrito San Miguel Chicaj,Bodega Distrito San Miguel Chicaj,bod_dist,baja-verapaz-san-miguel-chicaj,true,true,2026-01-01,true
+BDIBV00007,Distrito San Jerónimo,Bodega Distrito San Jerónimo,bod_dist,baja-verapaz-san-jeronimo,true,true,2026-01-01,true
+BDIBV00008,Distrito El Chol,Bodega Distrito El Chol,bod_dist,baja-verapaz-santa-cruz-el-chol,true,true,2026-01-01,true
+BDICM00001,Distrito Chimaltenango,Bodega Distrito Chimaltenango,bod_dist,chimaltenango-chimaltenango,true,true,2026-01-01,true
+BDICM00002,Distrito Tecpán Guatemala,Bodega Distrito Tecpán Guatemala,bod_dist,chimaltenango-tecpan-guatemala,true,true,2026-01-01,true
+BDICM00003,Distrito San Juan Comalapa,Bodega Distrito San Juan Comalapa,bod_dist,chimaltenango-san-juan-comalapa,true,true,2026-01-01,true
+BDICM00004,Distrito San Martín Jilotepeque,Bodega Distrito San Martín Jilotepeque,bod_dist,chimaltenango-san-martin-jilotepeque,true,true,2026-01-01,true
+BDICM00005,Distrito San José Poaquil,Bodega Distrito San José Poaquil,bod_dist,chimaltenango-san-jose-poaquil,true,true,2026-01-01,true
+BDICM00006,Distrito Patzún,Bodega Distrito Patzún,bod_dist,chimaltenango-patzun,true,true,2026-01-01,true
+BDICM00007,Distrito San Andrés Itzapa,Bodega Distrito San Andrés Itzapa,bod_dist,chimaltenango-san-andres-itzapa,true,true,2026-01-01,true
+BDICM00008,Distrito San Pedro Yepocapa,Bodega Distrito San Pedro Yepocapa,bod_dist,chimaltenango-san-pedro-yepocapa,true,true,2026-01-01,true
+BDICM00009,Distrito Acatenango,Bodega Distrito Acatenango,bod_dist,chimaltenango-acatenango,true,true,2026-01-01,true
+BDICM00010,Distrito Patzicía,Bodega Distrito Patzicía,bod_dist,chimaltenango-patzicia,true,true,2026-01-01,true
+BDICM00011,Distrito San Miguel Pochuta,Bodega Distrito San Miguel Pochuta,bod_dist,chimaltenango-san-miguel-pochuta,true,true,2026-01-01,true
+BDICM00012,Distrito Zaragoza,Bodega Distrito Zaragoza,bod_dist,chimaltenango-zaragoza,true,true,2026-01-01,true
+BDICM00013,Distrito Santa Apolonia,Bodega Distrito Santa Apolonia,bod_dist,chimaltenango-santa-apolonia,true,true,2026-01-01,true
+BDICM00014,Distrito El Tejar,Bodega Distrito El Tejar,bod_dist,chimaltenango-el-tejar,true,true,2026-01-01,true
+BDICM00015,Distrito Parramos,Bodega Distrito Parramos,bod_dist,chimaltenango-parramos,true,true,2026-01-01,true
+BDICM00016,Distrito Paquip,Bodega Distrito Paquip,bod_dist,chimaltenango-tecpan-guatemala,true,true,2026-01-01,true
+BDICM00017,Distrito Santa Cruz Balanya,Bodega Distrito Santa Cruz Balanya,bod_dist,chimaltenango-santa-cruz-balanya,true,true,2026-01-01,true
+BDICQ00001,Distrito San Juan La Ermita,Bodega Distrito San Juan La Ermita,bod_dist,chiquimula-san-juan-ermita,true,true,2026-01-01,true
+BDICQ00002,Distrito Esquipulas,Bodega Distrito Esquipulas,bod_dist,chiquimula-esquipulas,true,true,2026-01-01,true
+BDICQ00003,Distrito Concepción Las Minas,Bodega Distrito Concepción Las Minas,bod_dist,chiquimula-concepcion-las-minas,true,true,2026-01-01,true
+BDICQ00004,Distrito Jocotán,Bodega Distrito Jocotán,bod_dist,chiquimula-jocotan,true,true,2026-01-01,true
+BDICQ00005,Distrito Chiquimula,Bodega Distrito Chiquimula,bod_dist,chiquimula-chiquimula,true,true,2026-01-01,true
+BDICQ00006,Distrito Olopa,Bodega Distrito Olopa,bod_dist,chiquimula-olopa,true,true,2026-01-01,true
+BDICQ00007,Distrito Ipala,Bodega Distrito Ipala,bod_dist,chiquimula-ipala,true,true,2026-01-01,true
+BDICQ00008,Distrito Camotán,Bodega Distrito Camotán,bod_dist,chiquimula-camotan,true,true,2026-01-01,true
+BDICQ00009,Distrito Quezaltepeque,Bodega Distrito Quezaltepeque,bod_dist,chiquimula-quezaltepeque,true,true,2026-01-01,true
+BDICQ00010,Distrito San Jacinto,Bodega Distrito San Jacinto,bod_dist,chiquimula-san-jacinto,true,true,2026-01-01,true
+BDICQ00011,Distrito San José La Arada,Bodega Distrito San José La Arada,bod_dist,chiquimula-san-jose-la-arada,true,true,2026-01-01,true
+BDIEP00001,Distrito Morazán,Bodega Distrito Morazán,bod_dist,el-progreso-morazan,true,true,2026-01-01,true
+BDIEP00002,Distrito Guastatoya,Bodega Distrito Guastatoya,bod_dist,el-progreso-guastatoya,true,true,2026-01-01,true
+BDIEP00003,Distrito Sanarate,Bodega Distrito Sanarate,bod_dist,el-progreso-sanarate,true,true,2026-01-01,true
+BDIEP00004,Distrito San Cristóbal Acasaguastlán,Bodega Distrito San Cristóbal Acasaguastlán,bod_dist,el-progreso-san-cristobal-acasaguastlan,true,true,2026-01-01,true
+BDIEP00005,Distrito El Jícaro,Bodega Distrito El Jícaro,bod_dist,el-progreso-el-jicaro,true,true,2026-01-01,true
+BDIEP00006,Distrito San Antonio La Paz,Bodega Distrito San Antonio La Paz,bod_dist,el-progreso-san-antonio-la-paz,true,true,2026-01-01,true
+BDIEP00007,Distrito Sansáre,Bodega Distrito Sansáre,bod_dist,el-progreso-sansare,true,true,2026-01-01,true
+BDIEP00008,Distrito San Agustín Acasaguastlán,Bodega Distrito San Agustín Acasaguastlán,bod_dist,el-progreso-san-agustin-acasaguastlan,true,true,2026-01-01,true
+BDIES00001,Distrito San Vicente Pacaya,Bodega Distrito San Vicente Pacaya,bod_dist,escuintla-san-vicente-pacaya,true,true,2026-01-01,true
+BDIES00002,Distrito Palín,Bodega Distrito Palín,bod_dist,escuintla-palin,true,true,2026-01-01,true
+BDIES00003,Distrito Siquinalá,Bodega Distrito Siquinalá,bod_dist,escuintla-siquinala,true,true,2026-01-01,true
+BDIES00004,Distrito Guanagazapa,Bodega Distrito Guanagazapa,bod_dist,escuintla-guanagazapa,true,true,2026-01-01,true
+BDIES00005,Distrito Masagua,Bodega Distrito Masagua,bod_dist,escuintla-masagua,true,true,2026-01-01,true
+BDIES00006,Distrito Puerto San José,Bodega Distrito Puerto San José,bod_dist,escuintla-san-jose,true,true,2026-01-01,true
+BDIES00007,Distrito Puerto Iztapa,Bodega Distrito Puerto Iztapa,bod_dist,escuintla-iztapa,true,true,2026-01-01,true
+BDIES00008,Distrito La Gomera,Bodega Distrito La Gomera,bod_dist,escuintla-la-gomera,true,true,2026-01-01,true
+BDIES00009,Distrito Nueva Concepción,Bodega Distrito Nueva Concepción,bod_dist,escuintla-nueva-concepcion,true,true,2026-01-01,true
+BDIES00010,Distrito Tiquisate,Bodega Distrito Tiquisate,bod_dist,escuintla-tiquisate,true,true,2026-01-01,true
+BDIES00011,Distrito Santa Lucía Cotzumalguapa,Bodega Distrito Santa Lucía Cotzumalguapa,bod_dist,escuintla-santa-lucia-cotzumalguapa,true,true,2026-01-01,true
+BDIES00012,Distrito La Democracia,Bodega Distrito La Democracia,bod_dist,escuintla-la-democracia,true,true,2026-01-01,true
+BDIES00013,Distrito Escuintla,Bodega Distrito Escuintla,bod_dist,escuintla-escuintla,true,true,2026-01-01,true
+BDIES00014,Distrito Sipacate,Bodega Distrito Sipacate,bod_dist,escuintla-sipacate,true,true,2026-01-01,true
+BDIGU00001,Distrito El Amparo,Bodega Distrito El Amparo,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00002,Distrito Bethania,Bodega Distrito Bethania,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00003,Distrito Centro América,Bodega Distrito Centro América,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00004,"Distrito Santa Elena Iii, Zona 18","Bodega Distrito Santa Elena Iii, Zona 18",bod_dist,guatemala-chinautla,true,true,2026-01-01,true
+BDIGU00005,Distrito Zona 1,Bodega Distrito Zona 1,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00006,Distrito Zona 11,Bodega Distrito Zona 11,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00007,Distrito Zona 3,Bodega Distrito Zona 3,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00008,Distrito Zona 5,Bodega Distrito Zona 5,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00009,Distrito Justo Rufino Barrios,Bodega Distrito Justo Rufino Barrios,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00010,Distrito Zona 6,Bodega Distrito Zona 6,bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00011,"Distrito San Rafael La Laguna Ii, Zona 18","Bodega Distrito San Rafael La Laguna Ii, Zona 18",bod_dist,guatemala-guatemala,true,true,2026-01-01,true
+BDIGU00012,Distrito El Paraiso,Bodega Distrito El Paraiso,bod_dist,guatemala-palencia,true,true,2026-01-01,true
+BDIGU00013,Distrito Chuarrancho,Bodega Distrito Chuarrancho,bod_dist,guatemala-chuarrancho,true,true,2026-01-01,true
+BDIGU00014,Distrito El Milagro,Bodega Distrito El Milagro,bod_dist,guatemala-mixco,true,true,2026-01-01,true
+BDIGU00015,Distrito Mixco,Bodega Distrito Mixco,bod_dist,guatemala-mixco,true,true,2026-01-01,true
+BDIGU00016,Distrito Primero De Julio,Bodega Distrito Primero De Julio,bod_dist,guatemala-mixco,true,true,2026-01-01,true
+BDIGU00017,Distrito San Juan Sacatepéquez,Bodega Distrito San Juan Sacatepéquez,bod_dist,guatemala-san-juan-sacatepequez,true,true,2026-01-01,true
+BDIGU00018,Distrito San Raymundo,Bodega Distrito San Raymundo,bod_dist,guatemala-san-raymundo,true,true,2026-01-01,true
+BDIGU00019,Distrito Ciudad Quetzal,Bodega Distrito Ciudad Quetzal,bod_dist,guatemala-san-juan-sacatepequez,true,true,2026-01-01,true
+BDIGU00020,Distrito Satelite,Bodega Distrito Satelite,bod_dist,guatemala-mixco,true,true,2026-01-01,true
+BDIGU00021,Distrito Comunidad,Bodega Distrito Comunidad,bod_dist,guatemala-villa-nueva,true,true,2026-01-01,true
+BDIGU00022,Distrito Chinautla,Bodega Distrito Chinautla,bod_dist,guatemala-chinautla,true,true,2026-01-01,true
+BDIGU00023,Distrito Fraijanes,Bodega Distrito Fraijanes,bod_dist,guatemala-fraijanes,true,true,2026-01-01,true
+BDIGU00024,Distrito Palencia,Bodega Distrito Palencia,bod_dist,guatemala-palencia,true,true,2026-01-01,true
+BDIGU00025,Distrito San José Del Golfo,Bodega Distrito San José Del Golfo,bod_dist,guatemala-san-jose-del-golfo,true,true,2026-01-01,true
+BDIGU00026,Distrito San José Pinula,Bodega Distrito San José Pinula,bod_dist,guatemala-san-jose-pinula,true,true,2026-01-01,true
+BDIGU00027,Distrito San Pedro Ayampuc,Bodega Distrito San Pedro Ayampuc,bod_dist,guatemala-san-pedro-ayampuc,true,true,2026-01-01,true
+BDIGU00028,Distrito Santa Catarina Pinula,Bodega Distrito Santa Catarina Pinula,bod_dist,guatemala-santa-catarina-pinula,true,true,2026-01-01,true
+BDIGU00029,Distrito Tierra Nueva,Bodega Distrito Tierra Nueva,bod_dist,guatemala-chinautla,true,true,2026-01-01,true
+BDIGU00030,Distrito Amatitlán,Bodega Distrito Amatitlán,bod_dist,guatemala-amatitlan,true,true,2026-01-01,true
+BDIGU00031,Distrito Boca Del Monte,Bodega Distrito Boca Del Monte,bod_dist,guatemala-villa-canales,true,true,2026-01-01,true
+BDIGU00032,Distrito El Mezquital,Bodega Distrito El Mezquital,bod_dist,guatemala-villa-nueva,true,true,2026-01-01,true
+BDIGU00033,Distrito Peronia,Bodega Distrito Peronia,bod_dist,guatemala-villa-nueva,true,true,2026-01-01,true
+BDIGU00034,Distrito San Miguel Petapa,Bodega Distrito San Miguel Petapa,bod_dist,guatemala-san-miguel-petapa,true,true,2026-01-01,true
+BDIGU00035,Distrito Villa Canales,Bodega Distrito Villa Canales,bod_dist,guatemala-villa-canales,true,true,2026-01-01,true
+BDIGU00036,Distrito Villa Nueva,Bodega Distrito Villa Nueva,bod_dist,guatemala-villa-nueva,true,true,2026-01-01,true
+BDIGU00037,Distrito Ciudad Real,Bodega Distrito Ciudad Real,bod_dist,guatemala-villa-nueva,true,true,2026-01-01,true
+BDIHU00001,Distrito Colotenango,Bodega Distrito Colotenango,bod_dist,huehuetenango-colotenango,true,true,2026-01-01,true
+BDIHU00002,Distrito San Pedro Necta,Bodega Distrito San Pedro Necta,bod_dist,huehuetenango-san-pedro-necta,true,true,2026-01-01,true
+BDIHU00003,Distrito Jacaltenango,Bodega Distrito Jacaltenango,bod_dist,huehuetenango-jacaltenango,true,true,2026-01-01,true
+BDIHU00004,Distrito San Mateo Ixtatán,Bodega Distrito San Mateo Ixtatán,bod_dist,huehuetenango-san-mateo-ixtatan,true,true,2026-01-01,true
+BDIHU00005,Distrito Huehuetenango Norte El Calvario,Bodega Distrito Huehuetenango Norte El Calvario,bod_dist,huehuetenango-huehuetenango,true,true,2026-01-01,true
+BDIHU00006,Distrito San Rafael La Independencia,Bodega Distrito San Rafael La Independencia,bod_dist,huehuetenango-san-rafael-la-independencia,true,true,2026-01-01,true
+BDIHU00007,Distrito San Miguel Acatán,Bodega Distrito San Miguel Acatán,bod_dist,huehuetenango-san-miguel-acatan,true,true,2026-01-01,true
+BDIHU00008,Distrito Nentón,Bodega Distrito Nentón,bod_dist,huehuetenango-nenton,true,true,2026-01-01,true
+BDIHU00009,Distrito Aguacatán,Bodega Distrito Aguacatán,bod_dist,huehuetenango-aguacatan,true,true,2026-01-01,true
+BDIHU00010,Distrito Chiantla,Bodega Distrito Chiantla,bod_dist,huehuetenango-chiantla,true,true,2026-01-01,true
+BDIHU00011,Distrito Soloma,Bodega Distrito Soloma,bod_dist,huehuetenango-san-pedro-soloma,true,true,2026-01-01,true
+BDIHU00012,Distrito San Idelfonso Ixtahuacán,Bodega Distrito San Idelfonso Ixtahuacán,bod_dist,huehuetenango-san-ildefonso-ixtahuacan,true,true,2026-01-01,true
+BDIHU00013,Distrito Barillas,Bodega Distrito Barillas,bod_dist,huehuetenango-santa-cruz-barillas,true,true,2026-01-01,true
+BDIHU00014,Distrito Cuilco,Bodega Distrito Cuilco,bod_dist,huehuetenango-cuilco,true,true,2026-01-01,true
+BDIHU00015,Distrito Huehuetenango Sur,Bodega Distrito Huehuetenango Sur,bod_dist,huehuetenango-huehuetenango,true,true,2026-01-01,true
+BDIHU00016,Distrito Tectitán,Bodega Distrito Tectitán,bod_dist,huehuetenango-tectitan,true,true,2026-01-01,true
+BDIHU00017,Distrito Santa Ana Huista,Bodega Distrito Santa Ana Huista,bod_dist,huehuetenango-santa-ana-huista,true,true,2026-01-01,true
+BDIHU00018,Distrito San Antonio Huista,Bodega Distrito San Antonio Huista,bod_dist,huehuetenango-san-antonio-huista,true,true,2026-01-01,true
+BDIHU00019,Distrito Santiago Chimaltenango,Bodega Distrito Santiago Chimaltenango,bod_dist,huehuetenango-santiago-chimaltenango,true,true,2026-01-01,true
+BDIHU00020,Distrito Union Cantinil,Bodega Distrito Union Cantinil,bod_dist,huehuetenango-union-cantinil,true,true,2026-01-01,true
+BDIHU00021,Distrito San Gaspar Ixchil,Bodega Distrito San Gaspar Ixchil,bod_dist,huehuetenango-san-gaspar-ixchil,true,true,2026-01-01,true
+BDIHU00022,Distrito San Rafael Petzal,Bodega Distrito San Rafael Petzal,bod_dist,huehuetenango-san-rafael-petzal,true,true,2026-01-01,true
+BDIHU00023,Distrito San Sebastian Coatan,Bodega Distrito San Sebastian Coatan,bod_dist,huehuetenango-san-sebastian-coatan,true,true,2026-01-01,true
+BDIHU00024,Distrito San Juan Ixcoy,Bodega Distrito San Juan Ixcoy,bod_dist,huehuetenango-san-juan-ixcoy,true,true,2026-01-01,true
+BDIHU00025,Distrito Concepcion Huista,Bodega Distrito Concepcion Huista,bod_dist,huehuetenango-concepcion-huista,true,true,2026-01-01,true
+BDIHU00026,Distrito San Sebastian Huehuetenango,Bodega Distrito San Sebastian Huehuetenango,bod_dist,huehuetenango-san-sebastian-huehuetenango,true,true,2026-01-01,true
+BDIHU00027,Distrito Santa Eulalia,Bodega Distrito Santa Eulalia,bod_dist,huehuetenango-santa-eulalia,true,true,2026-01-01,true
+BDIHU00028,Distrito San Juan Atitan,Bodega Distrito San Juan Atitan,bod_dist,huehuetenango-san-juan-atitan,true,true,2026-01-01,true
+BDIHU00029,Distrito Todos Santos Cuchumatan,Bodega Distrito Todos Santos Cuchumatan,bod_dist,huehuetenango-todos-santos-cuchumatan,true,true,2026-01-01,true
+BDIHU00030,Distrito La Libertad,Bodega Distrito La Libertad,bod_dist,huehuetenango-la-libertad,true,true,2026-01-01,true
+BDIHU00031,Distrito Malacatancito,Bodega Distrito Malacatancito,bod_dist,huehuetenango-malacatancito,true,true,2026-01-01,true
+BDIHU00032,Distrito Petatán,Bodega Distrito Petatán,bod_dist,huehuetenango-petatan,true,true,2026-01-01,true
+BDIIZ00001,Distrito Livingston,Bodega Distrito Livingston,bod_dist,izabal-livingston,true,true,2026-01-01,true
+BDIIZ00002,Distrito Los Amates,Bodega Distrito Los Amates,bod_dist,izabal-los-amates,true,true,2026-01-01,true
+BDIIZ00003,Distrito Puerto Barrios,Bodega Distrito Puerto Barrios,bod_dist,izabal-puerto-barrios,true,true,2026-01-01,true
+BDIIZ00004,Distrito Santo Tomás De Castilla,Bodega Distrito Santo Tomás De Castilla,bod_dist,izabal-puerto-barrios,true,true,2026-01-01,true
+BDIIZ00005,Distrito Fronteras Río Dulce,Bodega Distrito Fronteras Río Dulce,bod_dist,izabal-livingston,true,true,2026-01-01,true
+BDIIZ00006,Distrito Navajoa,Bodega Distrito Navajoa,bod_dist,izabal-morales,true,true,2026-01-01,true
+BDIIZ00007,Distrito Morales,Bodega Distrito Morales,bod_dist,izabal-morales,true,true,2026-01-01,true
+BDIIZ00008,Distrito El Estor,Bodega Distrito El Estor,bod_dist,izabal-el-estor,true,true,2026-01-01,true
+BDIJA00001,Distrito Jalapa,Bodega Distrito Jalapa,bod_dist,jalapa-jalapa,true,true,2026-01-01,true
+BDIJA00002,Distrito San Pedro Pinula,Bodega Distrito San Pedro Pinula,bod_dist,jalapa-san-pedro-pinula,true,true,2026-01-01,true
+BDIJA00003,Distrito San Luis Jilotepeque,Bodega Distrito San Luis Jilotepeque,bod_dist,jalapa-san-luis-jilotepeque,true,true,2026-01-01,true
+BDIJA00004,Distrito Sanyuyo,Bodega Distrito Sanyuyo,bod_dist,jalapa-jalapa,true,true,2026-01-01,true
+BDIJA00005,Distrito Monjas,Bodega Distrito Monjas,bod_dist,jalapa-monjas,true,true,2026-01-01,true
+BDIJA00006,Distrito Mataquescuintla,Bodega Distrito Mataquescuintla,bod_dist,jalapa-mataquescuintla,true,true,2026-01-01,true
+BDIJA00007,Distrito San Manuel Chaparrón,Bodega Distrito San Manuel Chaparrón,bod_dist,jalapa-san-manuel-chaparron,true,true,2026-01-01,true
+BDIJA00008,Distrito San Carlos Alzatate,Bodega Distrito San Carlos Alzatate,bod_dist,jalapa-san-carlos-alzatate,true,true,2026-01-01,true
+BDIJU00001,Distrito Jutiapa,Bodega Distrito Jutiapa,bod_dist,jutiapa-jutiapa,true,true,2026-01-01,true
+BDIJU00002,Distrito Asunción Mita,Bodega Distrito Asunción Mita,bod_dist,jutiapa-asuncion-mita,true,true,2026-01-01,true
+BDIJU00003,Distrito El Progreso,Bodega Distrito El Progreso,bod_dist,jutiapa-el-progreso,true,true,2026-01-01,true
+BDIJU00004,Distrito Santa Catarina Mita,Bodega Distrito Santa Catarina Mita,bod_dist,jutiapa-santa-catarina-mita,true,true,2026-01-01,true
+BDIJU00005,Distrito Comapa,Bodega Distrito Comapa,bod_dist,jutiapa-comapa,true,true,2026-01-01,true
+BDIJU00006,Distrito El Adelanto,Bodega Distrito El Adelanto,bod_dist,jutiapa-el-adelanto,true,true,2026-01-01,true
+BDIJU00007,Distrito Atescatempa,Bodega Distrito Atescatempa,bod_dist,jutiapa-atescatempa,true,true,2026-01-01,true
+BDIJU00008,Distrito Jalpatagua,Bodega Distrito Jalpatagua,bod_dist,jutiapa-jalpatagua,true,true,2026-01-01,true
+BDIJU00009,Distrito Moyuta,Bodega Distrito Moyuta,bod_dist,jutiapa-moyuta,true,true,2026-01-01,true
+BDIJU00010,Distrito San José Acatempa,Bodega Distrito San José Acatempa,bod_dist,jutiapa-san-jose-acatempa,true,true,2026-01-01,true
+BDIJU00011,Distrito Quezada,Bodega Distrito Quezada,bod_dist,jutiapa-quesada,true,true,2026-01-01,true
+BDIJU00012,Distrito Conguaco,Bodega Distrito Conguaco,bod_dist,jutiapa-conguaco,true,true,2026-01-01,true
+BDIJU00013,Distrito Agua Blanca,Bodega Distrito Agua Blanca,bod_dist,jutiapa-agua-blanca,true,true,2026-01-01,true
+BDIJU00014,Distrito Ciudad Pedro De Alvarado,Bodega Distrito Ciudad Pedro De Alvarado,bod_dist,jutiapa-moyuta,true,true,2026-01-01,true
+BDIJU00015,Distrito Yupiltepeque,Bodega Distrito Yupiltepeque,bod_dist,jutiapa-yupiltepeque,true,true,2026-01-01,true
+BDIJU00016,Distrito Zapotitlán,Bodega Distrito Zapotitlán,bod_dist,jutiapa-zapotitlan,true,true,2026-01-01,true
+BDIJU00017,Distrito Jerez,Bodega Distrito Jerez,bod_dist,jutiapa-jerez,true,true,2026-01-01,true
+BDIJU00018,Distrito Pasaco,Bodega Distrito Pasaco,bod_dist,jutiapa-pasaco,true,true,2026-01-01,true
+BDIJU00019,Distrito Los Anonos,Bodega Distrito Los Anonos,bod_dist,jutiapa-jutiapa,true,true,2026-01-01,true
+BDIPE00001,Distrito San José,Bodega Distrito San José,bod_dist,peten-san-jose,true,true,2026-01-01,true
+BDIPE00002,Distrito Flores,Bodega Distrito Flores,bod_dist,peten-flores,true,true,2026-01-01,true
+BDIPE00003,Distrito Melchor De Mencos,Bodega Distrito Melchor De Mencos,bod_dist,peten-melchor-de-mencos,true,true,2026-01-01,true
+BDIPE00004,Distrito San Francisco,Bodega Distrito San Francisco,bod_dist,peten-san-francisco,true,true,2026-01-01,true
+BDIPE00005,Distrito San Benito,Bodega Distrito San Benito,bod_dist,peten-san-benito,true,true,2026-01-01,true
+BDIPE00006,Distrito San Andres,Bodega Distrito San Andres,bod_dist,peten-san-andres,true,true,2026-01-01,true
+BDIPE00007,Distrito Sayaxché,Bodega Distrito Sayaxché,bod_dist,peten-sayaxche,true,true,2026-01-01,true
+BDIPE00008,Distrito Las Cruces,Bodega Distrito Las Cruces,bod_dist,peten-las-cruces,true,true,2026-01-01,true
+BDIPE00009,Distrito El Naranjo,Bodega Distrito El Naranjo,bod_dist,peten-la-libertad,true,true,2026-01-01,true
+BDIPE00010,Distrito Nueva Esperanza,Bodega Distrito Nueva Esperanza,bod_dist,peten-sayaxche,true,true,2026-01-01,true
+BDIPE00011,Distrito Tierra Blanca,Bodega Distrito Tierra Blanca,bod_dist,peten-sayaxche,true,true,2026-01-01,true
+BDIPE00012,Distrito Poptún,Bodega Distrito Poptún,bod_dist,peten-poptun,true,true,2026-01-01,true
+BDIPE00013,Distrito Santa Ana,Bodega Distrito Santa Ana,bod_dist,peten-santa-ana,true,true,2026-01-01,true
+BDIPE00014,Distrito Dolores,Bodega Distrito Dolores,bod_dist,peten-dolores,true,true,2026-01-01,true
+BDIPE00015,Distrito San Luis,Bodega Distrito San Luis,bod_dist,peten-san-luis,true,true,2026-01-01,true
+BDIPE00016,Distrito Chacté,Bodega Distrito Chacté,bod_dist,peten-san-luis,true,true,2026-01-01,true
+BDIPE00017,Distrito El Chal,Bodega Distrito El Chal,bod_dist,peten-el-chal,true,true,2026-01-01,true
+BDIQE00001,Distrito Coatepeque,Bodega Distrito Coatepeque,bod_dist,quetzaltenango-coatepeque,true,true,2026-01-01,true
+BDIQE00002,Distrito El Palmar,Bodega Distrito El Palmar,bod_dist,quetzaltenango-el-palmar,true,true,2026-01-01,true
+BDIQE00003,Distrito Colomba,Bodega Distrito Colomba,bod_dist,quetzaltenango-colomba,true,true,2026-01-01,true
+BDIQE00004,Distrito San Juan Ostuncalco,Bodega Distrito San Juan Ostuncalco,bod_dist,quetzaltenango-ostuncalco,true,true,2026-01-01,true
+BDIQE00005,Distrito San Francisco La Unión,Bodega Distrito San Francisco La Unión,bod_dist,quetzaltenango-san-francisco-la-union,true,true,2026-01-01,true
+BDIQE00006,Distrito Génova,Bodega Distrito Génova,bod_dist,quetzaltenango-genova,true,true,2026-01-01,true
+BDIQE00007,Distrito San Martín Sacatepéquez,Bodega Distrito San Martín Sacatepéquez,bod_dist,quetzaltenango-san-martin-sacatepequez,true,true,2026-01-01,true
+BDIQE00008,Distrito Cabricán,Bodega Distrito Cabricán,bod_dist,quetzaltenango-cabrican,true,true,2026-01-01,true
+BDIQE00009,Distrito Quetzaltenango,Bodega Distrito Quetzaltenango,bod_dist,quetzaltenango-quetzaltenango,true,true,2026-01-01,true
+BDIQE00010,Distrito San Carlos Sija,Bodega Distrito San Carlos Sija,bod_dist,quetzaltenango-san-carlos-sija,true,true,2026-01-01,true
+BDIQE00011,Distrito Cajolá,Bodega Distrito Cajolá,bod_dist,quetzaltenango-cajola,true,true,2026-01-01,true
+BDIQE00012,Distrito Cantel,Bodega Distrito Cantel,bod_dist,quetzaltenango-cantel,true,true,2026-01-01,true
+BDIQE00013,Distrito Flores Costa Cuca,Bodega Distrito Flores Costa Cuca,bod_dist,quetzaltenango-flores-costa-cuca,true,true,2026-01-01,true
+BDIQE00014,Distrito Palestina De Los Altos,Bodega Distrito Palestina De Los Altos,bod_dist,quetzaltenango-palestina-de-los-altos,true,true,2026-01-01,true
+BDIQE00015,Distrito Salcajá,Bodega Distrito Salcajá,bod_dist,quetzaltenango-salcaja,true,true,2026-01-01,true
+BDIQE00016,Distrito Sibilia,Bodega Distrito Sibilia,bod_dist,quetzaltenango-sibilia,true,true,2026-01-01,true
+BDIQE00017,Distrito Zunil,Bodega Distrito Zunil,bod_dist,quetzaltenango-zunil,true,true,2026-01-01,true
+BDIQE00018,Distrito Concepción Chiquirichapa,Bodega Distrito Concepción Chiquirichapa,bod_dist,quetzaltenango-concepcion-chiquirichapa,true,true,2026-01-01,true
+BDIQE00019,Distrito Olintepeque,Bodega Distrito Olintepeque,bod_dist,quetzaltenango-olintepeque,true,true,2026-01-01,true
+BDIQE00020,Distrito La Esperanza,Bodega Distrito La Esperanza,bod_dist,quetzaltenango-la-esperanza,true,true,2026-01-01,true
+BDIQE00021,Distrito Almolonga,Bodega Distrito Almolonga,bod_dist,quetzaltenango-almolonga,true,true,2026-01-01,true
+BDIQE00022,Distrito San Mateo,Bodega Distrito San Mateo,bod_dist,quetzaltenango-san-mateo,true,true,2026-01-01,true
+BDIQE00023,Distrito San Miguel Siguila,Bodega Distrito San Miguel Siguila,bod_dist,quetzaltenango-san-miguel-siguila,true,true,2026-01-01,true
+BDIQE00024,Distrito Huitan,Bodega Distrito Huitan,bod_dist,quetzaltenango-huitan,true,true,2026-01-01,true
+BDIQI00001,Distrito Joyabaj,Bodega Distrito Joyabaj,bod_dist,quiche-joyabaj,true,true,2026-01-01,true
+BDIQI00002,Distrito San Antonio Ilotenango,Bodega Distrito San Antonio Ilotenango,bod_dist,quiche-san-antonio-ilotenango,true,true,2026-01-01,true
+BDIQI00003,Distrito Cunén,Bodega Distrito Cunén,bod_dist,quiche-cunen,true,true,2026-01-01,true
+BDIQI00004,Distrito San Bartolomé Jocotenango,Bodega Distrito San Bartolomé Jocotenango,bod_dist,quiche-san-bartolome-jocotenango,true,true,2026-01-01,true
+BDIQI00005,Distrito Zacualpa,Bodega Distrito Zacualpa,bod_dist,quiche-zacualpa,true,true,2026-01-01,true
+BDIQI00006,Distrito Sacapulas,Bodega Distrito Sacapulas,bod_dist,quiche-sacapulas,true,true,2026-01-01,true
+BDIQI00007,Distrito Chichicastenango,Bodega Distrito Chichicastenango,bod_dist,quiche-chichicastenango,true,true,2026-01-01,true
+BDIQI00008,Distrito San Andrés Sajcabajá,Bodega Distrito San Andrés Sajcabajá,bod_dist,quiche-san-andres-sajcabaja,true,true,2026-01-01,true
+BDIQI00009,Distrito Chicamán,Bodega Distrito Chicamán,bod_dist,quiche-chicaman,true,true,2026-01-01,true
+BDIQI00010,Distrito Uspantán,Bodega Distrito Uspantán,bod_dist,quiche-uspantan,true,true,2026-01-01,true
+BDIQI00011,Distrito Chiché,Bodega Distrito Chiché,bod_dist,quiche-chiche,true,true,2026-01-01,true
+BDIQI00012,Distrito Canillá,Bodega Distrito Canillá,bod_dist,quiche-canilla,true,true,2026-01-01,true
+BDIQI00013,Distrito Santa Cruz Del Quiché,Bodega Distrito Santa Cruz Del Quiché,bod_dist,quiche-santa-cruz-del-quiche,true,true,2026-01-01,true
+BDIQI00014,Distrito San Pedro Jocopilas,Bodega Distrito San Pedro Jocopilas,bod_dist,quiche-san-pedro-jocopilas,true,true,2026-01-01,true
+BDIQI00015,Distrito Chupol,Bodega Distrito Chupol,bod_dist,quiche-chichicastenango,true,true,2026-01-01,true
+BDIQI00016,Distrito Chinique,Bodega Distrito Chinique,bod_dist,quiche-chinique,true,true,2026-01-01,true
+BDIQI00017,Distrito Pachalum,Bodega Distrito Pachalum,bod_dist,quiche-pachalum,true,true,2026-01-01,true
+BDIQI00018,Distrito Patzité,Bodega Distrito Patzité,bod_dist,quiche-patzite,true,true,2026-01-01,true
+BDIQI00019,Distrito La Parroquia,Bodega Distrito La Parroquia,bod_dist,quiche-ixcan,true,true,2026-01-01,true
+BDIQI00020,Distrito La Taña,Bodega Distrito La Taña,bod_dist,quiche-uspantan,true,true,2026-01-01,true
+BDIQI00021,Distrito Ingenieros,Bodega Distrito Ingenieros,bod_dist,quiche-ixcan,true,true,2026-01-01,true
+BDIQI00022,Distrito Tzetún,Bodega Distrito Tzetún,bod_dist,quiche-ixcan,true,true,2026-01-01,true
+BDIQI00023,Distrito Playa Grande,Bodega Distrito Playa Grande,bod_dist,quiche-ixcan,true,true,2026-01-01,true
+BDIQI00024,Distrito Chajul,Bodega Distrito Chajul,bod_dist,quiche-chajul,true,true,2026-01-01,true
+BDIQI00025,Distrito Nebaj,Bodega Distrito Nebaj,bod_dist,quiche-nebaj,true,true,2026-01-01,true
+BDIQI00026,Distrito San Juan Cotzal,Bodega Distrito San Juan Cotzal,bod_dist,quiche-san-juan-cotzal,true,true,2026-01-01,true
+BDIRE00001,Distrito Nuevo San Carlos,Bodega Distrito Nuevo San Carlos,bod_dist,retalhuleu-nuevo-san-carlos,true,true,2026-01-01,true
+BDIRE00002,Distrito San Sebastián,Bodega Distrito San Sebastián,bod_dist,retalhuleu-san-sebastian,true,true,2026-01-01,true
+BDIRE00003,Distrito La Máquina,Bodega Distrito La Máquina,bod_dist,retalhuleu-san-andres-villa-seca,true,true,2026-01-01,true
+BDIRE00004,Distrito Caballo Blanco,Bodega Distrito Caballo Blanco,bod_dist,retalhuleu-retalhuleu,true,true,2026-01-01,true
+BDIRE00005,Distrito Retalhuleu,Bodega Distrito Retalhuleu,bod_dist,retalhuleu-retalhuleu,true,true,2026-01-01,true
+BDIRE00006,Distrito Champerico,Bodega Distrito Champerico,bod_dist,retalhuleu-champerico,true,true,2026-01-01,true
+BDIRE00007,Distrito Santa Cruz Muluá,Bodega Distrito Santa Cruz Muluá,bod_dist,retalhuleu-santa-cruz-mulua,true,true,2026-01-01,true
+BDIRE00008,Distrito San Felipe,Bodega Distrito San Felipe,bod_dist,retalhuleu-san-felipe,true,true,2026-01-01,true
+BDIRE00009,Distrito El Asintal,Bodega Distrito El Asintal,bod_dist,retalhuleu-el-asintal,true,true,2026-01-01,true
+BDIRE00010,Distrito San Andrés Villaseca,Bodega Distrito San Andrés Villaseca,bod_dist,retalhuleu-san-andres-villa-seca,true,true,2026-01-01,true
+BDIRE00011,Distrito San Martín Zapotitlán,Bodega Distrito San Martín Zapotitlán,bod_dist,retalhuleu-san-martin-zapotitlan,true,true,2026-01-01,true
+BDISA00001,Distrito Antigua Guatemala,Bodega Distrito Antigua Guatemala,bod_dist,sacatepequez-antigua-guatemala,true,true,2026-01-01,true
+BDISA00002,Distrito Santiago Sacatepéquez,Bodega Distrito Santiago Sacatepéquez,bod_dist,sacatepequez-santiago-sacatepequez,true,true,2026-01-01,true
+BDISA00003,Distrito San Juan Alotenango,Bodega Distrito San Juan Alotenango,bod_dist,sacatepequez-alotenango,true,true,2026-01-01,true
+BDISA00004,Distrito Sumpango,Bodega Distrito Sumpango,bod_dist,sacatepequez-sumpango,true,true,2026-01-01,true
+BDISM00001,Distrito Tacaná,Bodega Distrito Tacaná,bod_dist,san-marcos-tacana,true,true,2026-01-01,true
+BDISM00002,Distrito Concepción Tutuapa,Bodega Distrito Concepción Tutuapa,bod_dist,san-marcos-concepcion-tutuapa,true,true,2026-01-01,true
+BDISM00003,Distrito Tajumulco,Bodega Distrito Tajumulco,bod_dist,san-marcos-tajumulco,true,true,2026-01-01,true
+BDISM00004,Distrito Comitancillo,Bodega Distrito Comitancillo,bod_dist,san-marcos-comitancillo,true,true,2026-01-01,true
+BDISM00005,Distrito Malacatán,Bodega Distrito Malacatán,bod_dist,san-marcos-malacatan,true,true,2026-01-01,true
+BDISM00006,Distrito El Tumbador,Bodega Distrito El Tumbador,bod_dist,san-marcos-el-tumbador,true,true,2026-01-01,true
+BDISM00007,Distrito Tecún Umán,Bodega Distrito Tecún Umán,bod_dist,san-marcos-ayutla,true,true,2026-01-01,true
+BDISM00008,Distrito Sibinal,Bodega Distrito Sibinal,bod_dist,san-marcos-sibinal,true,true,2026-01-01,true
+BDISM00009,Distrito San José Ojetenam,Bodega Distrito San José Ojetenam,bod_dist,san-marcos-san-jose-ojetenam,true,true,2026-01-01,true
+BDISM00010,Distrito Tejutla,Bodega Distrito Tejutla,bod_dist,san-marcos-tejutla,true,true,2026-01-01,true
+BDISM00011,Distrito El Rodeo,Bodega Distrito El Rodeo,bod_dist,san-marcos-san-jose-el-rodeo,true,true,2026-01-01,true
+BDISM00012,Distrito Sipacapa,Bodega Distrito Sipacapa,bod_dist,san-marcos-sipacapa,true,true,2026-01-01,true
+BDISM00013,Distrito San Miguel Ixtahuacán,Bodega Distrito San Miguel Ixtahuacán,bod_dist,san-marcos-san-miguel-ixtahuacan,true,true,2026-01-01,true
+BDISM00014,Distrito La Reforma,Bodega Distrito La Reforma,bod_dist,san-marcos-la-reforma,true,true,2026-01-01,true
+BDISM00015,Distrito San Lorenzo,Bodega Distrito San Lorenzo,bod_dist,san-marcos-san-lorenzo,true,true,2026-01-01,true
+BDISM00016,Distrito El Quetzal,Bodega Distrito El Quetzal,bod_dist,san-marcos-el-quetzal,true,true,2026-01-01,true
+BDISM00017,Distrito San Pablo,Bodega Distrito San Pablo,bod_dist,san-marcos-san-pablo,true,true,2026-01-01,true
+BDISM00018,Distrito San Rafael Pie De La Cuesta,Bodega Distrito San Rafael Pie De La Cuesta,bod_dist,san-marcos-san-rafael-pie-de-la-cuesta,true,true,2026-01-01,true
+BDISM00019,Distrito San Pedro Sacatepéquez,Bodega Distrito San Pedro Sacatepéquez,bod_dist,san-marcos-san-pedro-sacatepequez,true,true,2026-01-01,true
+BDISM00020,Distrito San Marcos,Bodega Distrito San Marcos,bod_dist,san-marcos-san-marcos,true,true,2026-01-01,true
+BDISM00021,Distrito Ixchiguan,Bodega Distrito Ixchiguan,bod_dist,san-marcos-ixchiguan,true,true,2026-01-01,true
+BDISM00022,Distrito La Blanca,Bodega Distrito La Blanca,bod_dist,san-marcos-la-blanca,true,true,2026-01-01,true
+BDISO00001,Distrito Sololá,Bodega Distrito Sololá,bod_dist,solola-solola,true,true,2026-01-01,true
+BDISO00002,Distrito Santiago Atitlán,Bodega Distrito Santiago Atitlán,bod_dist,solola-santiago-atitlan,true,true,2026-01-01,true
+BDISO00003,Distrito No.9 Xejuyup Boca Costa De Nahuala,Bodega Distrito No.9 Xejuyup Boca Costa De Nahuala,bod_dist,solola-santa-lucia-utatlan,true,true,2026-01-01,true
+BDISO00004,Distrito Santa Lucía Utatlán,Bodega Distrito Santa Lucía Utatlán,bod_dist,solola-santa-lucia-utatlan,true,true,2026-01-01,true
+BDISO00005,Distrito San Lucas Tolimán,Bodega Distrito San Lucas Tolimán,bod_dist,solola-san-lucas-toliman,true,true,2026-01-01,true
+BDISO00006,Distrito Nahualá,Bodega Distrito Nahualá,bod_dist,solola-nahuala,true,true,2026-01-01,true
+BDISO00007,Distrito Guineales,Bodega Distrito Guineales,bod_dist,solola-santa-catarina-ixtahuacan,true,true,2026-01-01,true
+BDISO00008,Distrito Panajachel,Bodega Distrito Panajachel,bod_dist,solola-panajachel,true,true,2026-01-01,true
+BDISO00009,Distrito San Pablo La Laguna,Bodega Distrito San Pablo La Laguna,bod_dist,solola-san-pablo-la-laguna,true,true,2026-01-01,true
+BDISO00010,Distrito San Pedro La Laguna,Bodega Distrito San Pedro La Laguna,bod_dist,solola-san-pedro-la-laguna,true,true,2026-01-01,true
+BDISO00011,Distrito Santa Catarina Ixtahuacán,Bodega Distrito Santa Catarina Ixtahuacán,bod_dist,solola-santa-catarina-ixtahuacan,true,true,2026-01-01,true
+BDISO00012,Distrito La Ceiba,Bodega Distrito La Ceiba,bod_dist,solola-santa-catarina-ixtahuacan,true,true,2026-01-01,true
+BDISU00001,Distrito Mazatenango,Bodega Distrito Mazatenango,bod_dist,suchitepequez-mazatenango,true,true,2026-01-01,true
+BDISU00002,Distrito Chicacao,Bodega Distrito Chicacao,bod_dist,suchitepequez-chicacao,true,true,2026-01-01,true
+BDISU00003,Distrito Santo Tomas La Unión,Bodega Distrito Santo Tomas La Unión,bod_dist,suchitepequez-santo-tomas-la-union,true,true,2026-01-01,true
+BDISU00004,Distrito Santo Domingo,Bodega Distrito Santo Domingo,bod_dist,suchitepequez-santo-domingo-suchitepequez,true,true,2026-01-01,true
+BDISU00005,Distrito La Maquina,Bodega Distrito La Maquina,bod_dist,suchitepequez-san-jose-la-maquina,true,true,2026-01-01,true
+BDISU00006,Distrito Patulul,Bodega Distrito Patulul,bod_dist,suchitepequez-patulul,true,true,2026-01-01,true
+BDISU00007,Distrito Santa Barbara,Bodega Distrito Santa Barbara,bod_dist,suchitepequez-santa-barbara,true,true,2026-01-01,true
+BDISU00008,Distrito Pueblo Nuevo,Bodega Distrito Pueblo Nuevo,bod_dist,suchitepequez-pueblo-nuevo,true,true,2026-01-01,true
+BDISU00009,Distrito San José El Idolo,Bodega Distrito San José El Idolo,bod_dist,suchitepequez-san-jose-el-idolo,true,true,2026-01-01,true
+BDISU00010,Distrito San Antonio Suchitepéquez,Bodega Distrito San Antonio Suchitepéquez,bod_dist,suchitepequez-san-antonio-suchitepequez,true,true,2026-01-01,true
+BDISU00011,Distrito Río Bravo,Bodega Distrito Río Bravo,bod_dist,suchitepequez-rio-bravo,true,true,2026-01-01,true
+BDISU00012,Distrito Cuyotenango,Bodega Distrito Cuyotenango,bod_dist,suchitepequez-cuyotenango,true,true,2026-01-01,true
+BDITO00001,Distrito San Cristobal Totonicapán,Bodega Distrito San Cristobal Totonicapán,bod_dist,totonicapan-san-cristobal-totonicapan,true,true,2026-01-01,true
+BDITO00002,Distrito Momostenango,Bodega Distrito Momostenango,bod_dist,totonicapan-momostenango,true,true,2026-01-01,true
+BDITO00003,Distrito San Bartolo Aguas Calientes,Bodega Distrito San Bartolo Aguas Calientes,bod_dist,totonicapan-san-bartolo,true,true,2026-01-01,true
+BDITO00004,Distrito San Andrés Xecul,Bodega Distrito San Andrés Xecul,bod_dist,totonicapan-san-andres-xecul,true,true,2026-01-01,true
+BDITO00005,Distrito Santa Lucia La Reforma,Bodega Distrito Santa Lucia La Reforma,bod_dist,totonicapan-santa-lucia-la-reforma,true,true,2026-01-01,true
+BDITO00006,Distrito Santa María Chiquimula,Bodega Distrito Santa María Chiquimula,bod_dist,totonicapan-santa-maria-chiquimula,true,true,2026-01-01,true
+BDITO00007,Distrito Totonicapán,Bodega Distrito Totonicapán,bod_dist,totonicapan-totonicapan,true,true,2026-01-01,true
+BDITO00008,Distrito San Francisco El Alto,Bodega Distrito San Francisco El Alto,bod_dist,totonicapan-san-francisco-el-alto,true,true,2026-01-01,true
+BDITO00009,Distrito San Vicente Buenabaj,Bodega Distrito San Vicente Buenabaj,bod_dist,totonicapan-momostenango,true,true,2026-01-01,true
+BDIZA00001,Distrito Zacapa,Bodega Distrito Zacapa,bod_dist,zacapa-zacapa,true,true,2026-01-01,true
+BDIZA00002,Distrito Estanzuela,Bodega Distrito Estanzuela,bod_dist,zacapa-estanzuela,true,true,2026-01-01,true
+BDIZA00003,Distrito Río Hondo,Bodega Distrito Río Hondo,bod_dist,zacapa-rio-hondo,true,true,2026-01-01,true
+BDIZA00004,Distrito Gualán,Bodega Distrito Gualán,bod_dist,zacapa-gualan,true,true,2026-01-01,true
+BDIZA00005,Distrito Teculutan,Bodega Distrito Teculutan,bod_dist,zacapa-teculutan,true,true,2026-01-01,true
+BDIZA00006,Distrito Usumatlán,Bodega Distrito Usumatlán,bod_dist,zacapa-usumatlan,true,true,2026-01-01,true
+BDIZA00007,Distrito Cabañas,Bodega Distrito Cabañas,bod_dist,zacapa-cabanas,true,true,2026-01-01,true
+BDIZA00008,Distrito San Diego,Bodega Distrito San Diego,bod_dist,zacapa-san-diego,true,true,2026-01-01,true
+BDIZA00009,Distrito Huité,Bodega Distrito Huité,bod_dist,zacapa-huite,true,true,2026-01-01,true
+BDIZA00010,Distrito La Unión,Bodega Distrito La Unión,bod_dist,zacapa-la-union,true,true,2026-01-01,true
+BDIZA00011,Distrito San Jorge,Bodega Distrito San Jorge,bod_dist,zacapa-san-jorge,true,true,2026-01-01,true
+BDISR00001,Distrito Pueblo Nuevo Viñas,Bodega Distrito Pueblo Nuevo Viñas,bod_dist,santa-rosa-pueblo-nuevo-vinas,true,true,2026-01-01,true
+BDISR00002,Distrito Santa Rosa De Lima,Bodega Distrito Santa Rosa De Lima,bod_dist,santa-rosa-santa-rosa-de-lima,true,true,2026-01-01,true
+BDISR00003,Distrito Chiquimulilla,Bodega Distrito Chiquimulilla,bod_dist,santa-rosa-chiquimulilla,true,true,2026-01-01,true
+BDISR00004,Distrito Barberena,Bodega Distrito Barberena,bod_dist,santa-rosa-barberena,true,true,2026-01-01,true
+BDISR00005,Distrito Santa María Ixhuatán,Bodega Distrito Santa María Ixhuatán,bod_dist,santa-rosa-santa-maria-ixhuatan,true,true,2026-01-01,true
+BDISR00006,Distrito San Rafael Las Flores,Bodega Distrito San Rafael Las Flores,bod_dist,santa-rosa-san-rafael-las-flores,true,true,2026-01-01,true
+BDISR00007,Distrito Taxisco,Bodega Distrito Taxisco,bod_dist,santa-rosa-taxisco,true,true,2026-01-01,true
+BDISR00008,Distrito Santa Cruz Naranjo,Bodega Distrito Santa Cruz Naranjo,bod_dist,santa-rosa-santa-cruz-naranjo,true,true,2026-01-01,true
+BDISR00009,Distrito San Juan Tecuaco,Bodega Distrito San Juan Tecuaco,bod_dist,santa-rosa-san-juan-tecuaco,true,true,2026-01-01,true
+BDISR00010,Distrito Nueva Santa Rosa,Bodega Distrito Nueva Santa Rosa,bod_dist,santa-rosa-nueva-santa-rosa,true,true,2026-01-01,true
+BDISR00011,Distrito Guazacapán,Bodega Distrito Guazacapán,bod_dist,santa-rosa-guazacapan,true,true,2026-01-01,true
+BDISR00012,Distrito Cuilapa,Bodega Distrito Cuilapa,bod_dist,santa-rosa-cuilapa,true,true,2026-01-01,true
+BDISR00013,Distrito Casillas,Bodega Distrito Casillas,bod_dist,santa-rosa-casillas,true,true,2026-01-01,true
+BDISR00014,Distrito Oratorio,Bodega Distrito Oratorio,bod_dist,santa-rosa-oratorio,true,true,2026-01-01,true
+FAHOS00001,Farmacia Satélite Interna Hospital General San Juan de Dios,Farmacia Satélite Interna Hospital General San Juan de Dios,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00002,Farmacia Satélite Interna Hospital Roosevelt,Farmacia Satélite Interna Hospital Roosevelt,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00003,Farmacia Satélite Interna Hospital Nacional de Ortopedia y Rehabilitación Dr. Jorge Von Ahn,Farmacia Satélite Interna Hospital Nacional de Ortopedia y Rehabilitación Dr. Jorge Von Ahn,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00004,Farmacia Satélite Interna Hospital Nacional de Salud Mental Dr. Federico Mora,Farmacia Satélite Interna Hospital Nacional de Salud Mental Dr. Federico Mora,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00005,Farmacia Satélite Interna Hospital de Referencia Nacional de Enfermedades Respiratorias,Farmacia Satélite Interna Hospital de Referencia Nacional de Enfermedades Respiratorias,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00006,Farmacia Satélite Interna Hospital Infantil de Infectología y Rehabilitación,Farmacia Satélite Interna Hospital Infantil de Infectología y Rehabilitación,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00007,Farmacia Satélite Interna Hospital Nacional de Amatitlán,Farmacia Satélite Interna Hospital Nacional de Amatitlán,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00008,Farmacia Satélite Interna Hospital Nacional de Especialidades Quirúrgicas de Villa Nueva,Farmacia Satélite Interna Hospital Nacional de Especialidades Quirúrgicas de Villa Nueva,far_hosp,guatemala,true,true,2026-01-01,true
+FAHOS00009,Farmacia Satélite Interna Hospital Pedro de Bethancourt,Farmacia Satélite Interna Hospital Pedro de Bethancourt,far_hosp,sacatepequez,true,true,2026-01-01,true
+FAHOS00010,Farmacia Satélite Interna Hogar de Ancianos Fray Rodrigo de la Cruz,Farmacia Satélite Interna Hogar de Ancianos Fray Rodrigo de la Cruz,far_hosp,sacatepequez,true,true,2026-01-01,true
+FAHOS00011,Farmacia Satélite Interna Hospital Regional de Cuilapa,Farmacia Satélite Interna Hospital Regional de Cuilapa,far_hosp,santa-rosa,true,true,2026-01-01,true
+FAHOS00012,Farmacia Satélite Interna Hospital Regional de Escuintla,Farmacia Satélite Interna Hospital Regional de Escuintla,far_hosp,escuintla,true,true,2026-01-01,true
+FAHOS00013,Farmacia Satélite Interna Hospital de Tiquisate,Farmacia Satélite Interna Hospital de Tiquisate,far_hosp,escuintla,true,true,2026-01-01,true
+FAHOS00014,Farmacia Satélite Interna Hospital Maternoneonatal de Santa Lucía Cotzumalguapa,Farmacia Satélite Interna Hospital Maternoneonatal de Santa Lucía Cotzumalguapa,far_hosp,escuintla,true,true,2026-01-01,true
+FAHOS00015,Farmacia Satélite Interna Hospital Regional de Occidente,Farmacia Satélite Interna Hospital Regional de Occidente,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FAHOS00016,Farmacia Satélite Interna Hospital de Especialidades Rodolfo Robles,Farmacia Satélite Interna Hospital de Especialidades Rodolfo Robles,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FAHOS00017,Farmacia Satélite Interna Hospital Regional de Cobán,Farmacia Satélite Interna Hospital Regional de Cobán,far_hosp,alta-verapaz,true,true,2026-01-01,true
+FAHOS00018,Farmacia Satélite Interna Hospital Regional de Zacapa,Farmacia Satélite Interna Hospital Regional de Zacapa,far_hosp,zacapa,true,true,2026-01-01,true
+FAHOS00019,Farmacia Satélite Interna Hospital de Chiquimula,Farmacia Satélite Interna Hospital de Chiquimula,far_hosp,chiquimula,true,true,2026-01-01,true
+FAHOS00020,Farmacia Satélite Interna Hospital Nacional de Jalapa,Farmacia Satélite Interna Hospital Nacional de Jalapa,far_hosp,jalapa,true,true,2026-01-01,true
+FAHOS00021,Farmacia Satélite Interna Hospital Nacional de Jutiapa,Farmacia Satélite Interna Hospital Nacional de Jutiapa,far_hosp,jutiapa,true,true,2026-01-01,true
+FAHOS00022,Farmacia Satélite Interna Hospital Nacional de El Progreso,Farmacia Satélite Interna Hospital Nacional de El Progreso,far_hosp,el-progreso,true,true,2026-01-01,true
+FAHOS00023,Farmacia Satélite Interna Hospital Departamental de Sololá,Farmacia Satélite Interna Hospital Departamental de Sololá,far_hosp,solola,true,true,2026-01-01,true
+FAHOS00024,Farmacia Satélite Interna Hospital Departamental de Totonicapán,Farmacia Satélite Interna Hospital Departamental de Totonicapán,far_hosp,totonicapan,true,true,2026-01-01,true
+FAHOS00025,Farmacia Satélite Interna Hospital Nacional de Huehuetenango,Farmacia Satélite Interna Hospital Nacional de Huehuetenango,far_hosp,huehuetenango,true,true,2026-01-01,true
+FAHOS00026,Farmacia Satélite Interna Hospital Nacional de San Marcos,Farmacia Satélite Interna Hospital Nacional de San Marcos,far_hosp,san-marcos,true,true,2026-01-01,true
+FAHOS00027,Farmacia Satélite Interna Hospital Nacional de Malacatan,Farmacia Satélite Interna Hospital Nacional de Malacatan,far_hosp,san-marcos,true,true,2026-01-01,true
+FAHOS00028,Farmacia Satélite Interna Hospital Nacional de Coatepeque,Farmacia Satélite Interna Hospital Nacional de Coatepeque,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FAHOS00029,Farmacia Satélite Interna Hospital Regional de El Quiché,Farmacia Satélite Interna Hospital Regional de El Quiché,far_hosp,quiche,true,true,2026-01-01,true
+FAHOS00030,Farmacia Satélite Interna Hospital de Nebaj,Farmacia Satélite Interna Hospital de Nebaj,far_hosp,quiche,true,true,2026-01-01,true
+FAHOS00031,Farmacia Satélite Interna Bodega Hospital Nacional de Salamá,Farmacia Satélite Interna Bodega Hospital Nacional de Salamá,far_hosp,baja-verapaz,true,true,2026-01-01,true
+FAHOS00032,Farmacia Satélite Interna Hospital de Rabinal,Farmacia Satélite Interna Hospital de Rabinal,far_hosp,baja-verapaz,true,true,2026-01-01,true
+FAHOS00033,Farmacia Satélite Interna Hospital de Mazatenango,Farmacia Satélite Interna Hospital de Mazatenango,far_hosp,suchitepequez,true,true,2026-01-01,true
+FAHOS00034,Farmacia Satélite Interna Hospital de Retalhuleu,Farmacia Satélite Interna Hospital de Retalhuleu,far_hosp,retalhuleu,true,true,2026-01-01,true
+FAHOS00035,Farmacia Satélite Interna Hospital Distrital de Sayaxché,Farmacia Satélite Interna Hospital Distrital de Sayaxché,far_hosp,peten,true,true,2026-01-01,true
+FAHOS00036,Farmacia Satélite Interna Hospital de Melchor de Mencos,Farmacia Satélite Interna Hospital de Melchor de Mencos,far_hosp,peten,true,true,2026-01-01,true
+FAHOS00037,Farmacia Satélite Interna Hospital de Poptún,Farmacia Satélite Interna Hospital de Poptún,far_hosp,peten,true,true,2026-01-01,true
+FAHOS00038,Farmacia Satélite Interna Hospital de La Tinta,Farmacia Satélite Interna Hospital de La Tinta,far_hosp,alta-verapaz,true,true,2026-01-01,true
+FAHOS00039,Farmacia Satélite Interna Hospital de Uspantán,Farmacia Satélite Interna Hospital de Uspantán,far_hosp,quiche,true,true,2026-01-01,true
+FAHOS00040,Farmacia Satélite Interna Hospital de Joyabaj,Farmacia Satélite Interna Hospital de Joyabaj,far_hosp,quiche,true,true,2026-01-01,true
+FAHOS00041,Farmacia Satélite Interna Hospital de Barillas,Farmacia Satélite Interna Hospital de Barillas,far_hosp,huehuetenango,true,true,2026-01-01,true
+FAHOS00042,Farmacia Satélite Interna Hospital Nacional de San Pedro Necta,Farmacia Satélite Interna Hospital Nacional de San Pedro Necta,far_hosp,huehuetenango,true,true,2026-01-01,true
+FAHOS00043,Farmacia Satélite Interna Hospital Nacional de San Benito,Farmacia Satélite Interna Hospital Nacional de San Benito,far_hosp,peten,true,true,2026-01-01,true
+FAHOS00044,Farmacia Satélite Interna Hospital de la Amistad Japón Guatemala,Farmacia Satélite Interna Hospital de la Amistad Japón Guatemala,far_hosp,izabal,true,true,2026-01-01,true
+FAHOS00045,Farmacia Satélite Interna Hospital Infantil Elisa Martínez,Farmacia Satélite Interna Hospital Infantil Elisa Martínez,far_hosp,izabal,true,true,2026-01-01,true
+FAHOS00046,Farmacia Satélite Interna Hospital de Santa Bárbara,Farmacia Satélite Interna Hospital de Santa Bárbara,far_hosp,izabal,true,true,2026-01-01,true
+FAHOS00047,Farmacia Satélite Interna Hospital Nacional de Fray Bartolomé de las Casas,Farmacia Satélite Interna Hospital Nacional de Fray Bartolomé de las Casas,far_hosp,alta-verapaz,true,true,2026-01-01,true
+FAHOS00048,Farmacia Satélite Interna Hospital Nacional de Chimaltenango,Farmacia Satélite Interna Hospital Nacional de Chimaltenango,far_hosp,chimaltenango,true,true,2026-01-01,true
+FAHOS00049,Farmacia Satélite Interna Hospital General Tipo I de Tecpán Guatemala,Farmacia Satélite Interna Hospital General Tipo I de Tecpán Guatemala,far_hosp,chimaltenango,true,true,2026-01-01,true
+FUHOS00001,Farmacia Satélite UAI Hospital General San Juan de Dios,Farmacia Satélite UAI Hospital General San Juan de Dios,far_hosp,guatemala,true,true,2026-01-01,true
+FUHOS00002,Farmacia Satélite UAI Hospital Roosevelt,Farmacia Satélite UAI Hospital Roosevelt,far_hosp,guatemala,true,true,2026-01-01,true
+FUHOS00003,Farmacia Satélite UAI Hospital Hospital Pedro de Bethancourt,Farmacia Satélite UAI Hospital Hospital Pedro de Bethancourt,far_hosp,sacatepequez,true,true,2026-01-01,true
+FUHOS00004,Farmacia Satélite UAI Hospital Regional de Cuilapa,Farmacia Satélite UAI Hospital Regional de Cuilapa,far_hosp,santa-rosa,true,true,2026-01-01,true
+FUHOS00005,Farmacia Satélite UAI Hospital Regional de Escuintla,Farmacia Satélite UAI Hospital Regional de Escuintla,far_hosp,escuintla,true,true,2026-01-01,true
+FUHOS00006,Farmacia Satélite UAI Hospital Regional de Occidente,Farmacia Satélite UAI Hospital Regional de Occidente,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FUHOS00007,Farmacia Satélite UAI Hospital de Especialidades Rodolfo Robles,Farmacia Satélite UAI Hospital de Especialidades Rodolfo Robles,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FUHOS00008,Farmacia Satélite UAI Hospital Regional de Cobán,Farmacia Satélite UAI Hospital Regional de Cobán,far_hosp,alta-verapaz,true,true,2026-01-01,true
+FUHOS00009,Farmacia Satélite UAI Hospital Regional de Zacapa,Farmacia Satélite UAI Hospital Regional de Zacapa,far_hosp,zacapa,true,true,2026-01-01,true
+FUHOS00010,Farmacia Satélite UAI Hospital de Chiquimula,Farmacia Satélite UAI Hospital de Chiquimula,far_hosp,chiquimula,true,true,2026-01-01,true
+FUHOS00011,Farmacia Satélite UAI Hospital Nacional de Jalapa,Farmacia Satélite UAI Hospital Nacional de Jalapa,far_hosp,jalapa,true,true,2026-01-01,true
+FUHOS00012,Farmacia Satélite UAI Hospital Nacional de Huehuetenango,Farmacia Satélite UAI Hospital Nacional de Huehuetenango,far_hosp,huehuetenango,true,true,2026-01-01,true
+FUHOS00013,Farmacia Satélite UAI Hospital Nacional de Malacatan,Farmacia Satélite UAI Hospital Nacional de Malacatan,far_hosp,san-marcos,true,true,2026-01-01,true
+FUHOS00014,Farmacia Satélite UAI Hospital Nacional de Coatepeque,Farmacia Satélite UAI Hospital Nacional de Coatepeque,far_hosp,quetzaltenango,true,true,2026-01-01,true
+FUHOS00015,Farmacia Satélite UAI Hospital Regional de El Quiché,Farmacia Satélite UAI Hospital Regional de El Quiché,far_hosp,quiche,true,true,2026-01-01,true
+FUHOS00016,Farmacia Satélite UAI Bodega Hospital Nacional de Salamá,Farmacia Satélite UAI Bodega Hospital Nacional de Salamá,far_hosp,baja-verapaz,true,true,2026-01-01,true
+FUHOS00017,Farmacia Satélite UAI Hospital de Retalhuleu,Farmacia Satélite UAI Hospital de Retalhuleu,far_hosp,retalhuleu,true,true,2026-01-01,true
+FUHOS00018,Farmacia Satélite UAI Hospital de Melchor de Mencos,Farmacia Satélite UAI Hospital de Melchor de Mencos,far_hosp,peten,true,true,2026-01-01,true
+FUHOS00019,Farmacia Satélite UAI Hospital Nacional de San Benito,Farmacia Satélite UAI Hospital Nacional de San Benito,far_hosp,peten,true,true,2026-01-01,true
+FUHOS00020,Farmacia Satélite UAI Hospital de la Amistad Japón Guatemala,Farmacia Satélite UAI Hospital de la Amistad Japón Guatemala,far_hosp,izabal,true,true,2026-01-01,true
+FUHOS00021,Farmacia Satélite UAI Hospital Infantil Elisa Martínez,Farmacia Satélite UAI Hospital Infantil Elisa Martínez,far_hosp,izabal,true,true,2026-01-01,true
