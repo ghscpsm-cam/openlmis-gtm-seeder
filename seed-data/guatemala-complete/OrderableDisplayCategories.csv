@@ -1,0 +1,5 @@
+code,name,displayOrder,active
+vac,Vacunas,1,true
+med,Medicamentos,2,true
+meq,Médico Quirúrgicos,3,true
+lab,Laboratorio,4,true

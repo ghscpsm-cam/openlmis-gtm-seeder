@@ -1,0 +1,11 @@
+code,facility,name,description,parentNode,childNodes
+SN-departamento-de-almacen,BCA00001,Departamento de Almacén,Departamento de Almacén,,
+SN-bodega-central-dabma,BCB00001,Bodega Central DABMA,Bodega Central DABMA,SN-departamento-de-almacen,
+SN-bodega-central-de-medicamentos,BCM00002,Bodega Central de Medicamentos,Bodega Central de Medicamentos,SN-departamento-de-almacen,
+SN-bodega-central-de-suministros,BCS00003,Bodega Central de Suministros,Bodega Central de Suministros,SN-departamento-de-almacen,
+SN-bodega-central-de-donaciones,BCD00004,Bodega Central de Donaciones,Bodega Central de Donaciones,SN-departamento-de-almacen,
+SN-ddriss-alta-verapaz,BDAV00001,DDRISS Alta Verapaz,DDRISS Alta Verapaz,SN-bodega-central-dabma,
+SN-ddriss-baja-verapaz,BDBV00002,DDRISS Baja Verapaz,DDRISS Baja Verapaz,SN-bodega-central-dabma,
+SN-ddriss-chimaltenango,BDCM00003,DDRISS Chimaltenango,DDRISS Chimaltenango,SN-bodega-central-dabma,
+SN-ddriss-chiquimula,BDCQ00004,DDRISS Chiquimula,DDRISS Chiquimula,SN-bodega-central-dabma,
+SN-ddriss-el-progreso,BDEP0005,DDRISS El Progreso,DDRISS El Progreso,SN-bodega-central-dabma,

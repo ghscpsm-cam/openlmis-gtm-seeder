@@ -1,0 +1,6 @@
+from,to,type,entityName,defaultValue
+processingSchedule,processingSchedule,TO_OBJECT_BY_CODE,ProcessingSchedule,
+name,name,DIRECT,,
+startDate,startDate,DIRECT_DATE,,
+endDate,endDate,DIRECT_DATE,,
+numberOfMonths,numberOfMonths,DIRECT,,

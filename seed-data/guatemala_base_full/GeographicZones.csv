@@ -1,0 +1,364 @@
+code,name,level,parent
+gtm,Guatemala,country,
+alta-verapaz,Alta Verapaz,department,gtm
+baja-verapaz,Baja Verapaz,department,gtm
+chimaltenango,Chimaltenango,department,gtm
+chiquimula,Chiquimula,department,gtm
+el-progreso,El Progreso,department,gtm
+escuintla,Escuintla,department,gtm
+guatemala,Guatemala,department,gtm
+huehuetenango,Huehuetenango,department,gtm
+izabal,Izabal,department,gtm
+jalapa,Jalapa,department,gtm
+jutiapa,Jutiapa,department,gtm
+peten,Petén,department,gtm
+quetzaltenango,Quetzaltenango,department,gtm
+quiche,Quiché,department,gtm
+retalhuleu,Retalhuleu,department,gtm
+sacatepequez,Sacatepéquez,department,gtm
+san-marcos,San Marcos,department,gtm
+santa-rosa,Santa Rosa,department,gtm
+solola,Sololá,department,gtm
+suchitepequez,Suchitepéquez,department,gtm
+totonicapan,Totonicapán,department,gtm
+zacapa,Zacapa,department,gtm
+alta-verapaz-coban,Cobán,municipality,alta-verapaz
+alta-verapaz-santa-cruz-verapaz,Santa Cruz Verapaz,municipality,alta-verapaz
+alta-verapaz-san-cristobal-verapaz,San Cristóbal Verapaz,municipality,alta-verapaz
+alta-verapaz-tactic,Tactic,municipality,alta-verapaz
+alta-verapaz-tamahu,Tamahú,municipality,alta-verapaz
+alta-verapaz-san-miguel-tucuru,San Miguel Tucurú,municipality,alta-verapaz
+alta-verapaz-panzos,Panzós,municipality,alta-verapaz
+alta-verapaz-senahu,Senahú,municipality,alta-verapaz
+alta-verapaz-san-pedro-carcha,San Pedro Carchá,municipality,alta-verapaz
+alta-verapaz-san-juan-chamelco,San Juan Chamelco,municipality,alta-verapaz
+alta-verapaz-san-agustin-lanquin,San Agustín Lanquín,municipality,alta-verapaz
+alta-verapaz-santa-maria-cahabon,Santa María Cahabón,municipality,alta-verapaz
+alta-verapaz-chisec,Chisec,municipality,alta-verapaz
+alta-verapaz-chahal,Chahal,municipality,alta-verapaz
+alta-verapaz-fray-bartolome-de-las-casas,Fray Bartolomé de las Casas,municipality,alta-verapaz
+alta-verapaz-santa-catalina-la-tinta,Santa Catalina La Tinta,municipality,alta-verapaz
+alta-verapaz-raxruha,Raxruhá,municipality,alta-verapaz
+baja-verapaz-salama,Salamá,municipality,baja-verapaz
+baja-verapaz-san-miguel-chicaj,San Miguel Chicaj,municipality,baja-verapaz
+baja-verapaz-rabinal,Rabinal,municipality,baja-verapaz
+baja-verapaz-cubulco,Cubulco,municipality,baja-verapaz
+baja-verapaz-granados,Granados,municipality,baja-verapaz
+baja-verapaz-santa-cruz-el-chol,Santa Cruz el Chol,municipality,baja-verapaz
+baja-verapaz-san-jeronimo,San Jerónimo,municipality,baja-verapaz
+baja-verapaz-purulha,Purulhá,municipality,baja-verapaz
+chimaltenango-chimaltenango,Chimaltenango,municipality,chimaltenango
+chimaltenango-san-jose-poaquil,San José Poaquil,municipality,chimaltenango
+chimaltenango-san-martin-jilotepeque,San Martín Jilotepeque,municipality,chimaltenango
+chimaltenango-san-juan-comalapa,San Juan Comalapa,municipality,chimaltenango
+chimaltenango-santa-apolonia,Santa Apolonia,municipality,chimaltenango
+chimaltenango-tecpan-guatemala,Tecpán Guatemala,municipality,chimaltenango
+chimaltenango-patzun,Patzún,municipality,chimaltenango
+chimaltenango-san-miguel-pochuta,San Miguel Pochuta,municipality,chimaltenango
+chimaltenango-patzicia,Patzicía,municipality,chimaltenango
+chimaltenango-santa-cruz-balanya,Santa Cruz Balanyá,municipality,chimaltenango
+chimaltenango-acatenango,Acatenango,municipality,chimaltenango
+chimaltenango-san-pedro-yepocapa,San Pedro Yepocapa,municipality,chimaltenango
+chimaltenango-san-andres-itzapa,San Andrés Itzapa,municipality,chimaltenango
+chimaltenango-parramos,Parramos,municipality,chimaltenango
+chimaltenango-zaragoza,Zaragoza,municipality,chimaltenango
+chimaltenango-el-tejar,El Tejar,municipality,chimaltenango
+chiquimula-chiquimula,Chiquimula,municipality,chiquimula
+chiquimula-san-jose-la-arada,San José La Arada,municipality,chiquimula
+chiquimula-san-juan-ermita,San Juan Ermita,municipality,chiquimula
+chiquimula-jocotan,Jocotán,municipality,chiquimula
+chiquimula-camotan,Camotán,municipality,chiquimula
+chiquimula-olopa,Olopa,municipality,chiquimula
+chiquimula-esquipulas,Esquipulas,municipality,chiquimula
+chiquimula-concepcion-las-minas,Concepción Las Minas,municipality,chiquimula
+chiquimula-quezaltepeque,Quezaltepeque,municipality,chiquimula
+chiquimula-san-jacinto,San Jacinto,municipality,chiquimula
+chiquimula-ipala,Ipala,municipality,chiquimula
+el-progreso-guastatoya,Guastatoya,municipality,el-progreso
+el-progreso-morazan,Morazán,municipality,el-progreso
+el-progreso-san-agustin-acasaguastlan,San Agustín Acasaguastlán,municipality,el-progreso
+el-progreso-san-cristobal-acasaguastlan,San Cristóbal Acasaguastlán,municipality,el-progreso
+el-progreso-el-jicaro,El Jícaro,municipality,el-progreso
+el-progreso-sansare,Sansare,municipality,el-progreso
+el-progreso-sanarate,Sanarate,municipality,el-progreso
+el-progreso-san-antonio-la-paz,San Antonio La Paz,municipality,el-progreso
+escuintla-escuintla,Escuintla,municipality,escuintla
+escuintla-santa-lucia-cotzumalguapa,Santa Lucía Cotzumalguapa,municipality,escuintla
+escuintla-la-democracia,La Democracia,municipality,escuintla
+escuintla-siquinala,Siquinalá,municipality,escuintla
+escuintla-masagua,Masagua,municipality,escuintla
+escuintla-tiquisate,Tiquisate,municipality,escuintla
+escuintla-la-gomera,La Gomera,municipality,escuintla
+escuintla-guanagazapa,Guanagazapa,municipality,escuintla
+escuintla-san-jose,San José,municipality,escuintla
+escuintla-iztapa,Iztapa,municipality,escuintla
+escuintla-palin,Palín,municipality,escuintla
+escuintla-san-vicente-pacaya,San Vicente Pacaya,municipality,escuintla
+escuintla-nueva-concepcion,Nueva Concepción,municipality,escuintla
+escuintla-sipacate,Sipacate,municipality,escuintla
+guatemala-guatemala,Guatemala,municipality,guatemala
+guatemala-santa-catarina-pinula,Santa Catarina Pinula,municipality,guatemala
+guatemala-san-jose-pinula,San José Pinula,municipality,guatemala
+guatemala-san-jose-del-golfo,San José del Golfo,municipality,guatemala
+guatemala-palencia,Palencia,municipality,guatemala
+guatemala-chinautla,Chinautla,municipality,guatemala
+guatemala-san-pedro-ayampuc,San Pedro Ayampuc,municipality,guatemala
+guatemala-mixco,Mixco,municipality,guatemala
+guatemala-san-pedro-sacatepequez,San Pedro Sacatepéquez,municipality,guatemala
+guatemala-san-juan-sacatepequez,San Juan Sacatepéquez,municipality,guatemala
+guatemala-san-raymundo,San Raymundo,municipality,guatemala
+guatemala-chuarrancho,Chuarrancho,municipality,guatemala
+guatemala-fraijanes,Fraijanes,municipality,guatemala
+guatemala-amatitlan,Amatitlán,municipality,guatemala
+guatemala-villa-nueva,Villa Nueva,municipality,guatemala
+guatemala-villa-canales,Villa Canales,municipality,guatemala
+guatemala-san-miguel-petapa,San Miguel Petapa,municipality,guatemala
+huehuetenango-huehuetenango,Huehuetenango,municipality,huehuetenango
+huehuetenango-chiantla,Chiantla,municipality,huehuetenango
+huehuetenango-malacatancito,Malacatancito,municipality,huehuetenango
+huehuetenango-cuilco,Cuilco,municipality,huehuetenango
+huehuetenango-nenton,Nentón,municipality,huehuetenango
+huehuetenango-san-pedro-necta,San Pedro Necta,municipality,huehuetenango
+huehuetenango-jacaltenango,Jacaltenango,municipality,huehuetenango
+huehuetenango-san-pedro-soloma,San Pedro Soloma,municipality,huehuetenango
+huehuetenango-san-ildefonso-ixtahuacan,San Ildefonso Ixtahuacán,municipality,huehuetenango
+huehuetenango-santa-barbara,Santa Bárbara,municipality,huehuetenango
+huehuetenango-la-libertad,La Libertad,municipality,huehuetenango
+huehuetenango-la-democracia,La Democracia,municipality,huehuetenango
+huehuetenango-san-miguel-acatan,San Miguel Acatán,municipality,huehuetenango
+huehuetenango-san-rafael-la-independencia,San Rafael La Independencia,municipality,huehuetenango
+huehuetenango-todos-santos-cuchumatan,Todos Santos Cuchumatán,municipality,huehuetenango
+huehuetenango-san-juan-atitan,San Juan Atitán,municipality,huehuetenango
+huehuetenango-santa-eulalia,Santa Eulalia,municipality,huehuetenango
+huehuetenango-san-mateo-ixtatan,San Mateo Ixtatán,municipality,huehuetenango
+huehuetenango-colotenango,Colotenango,municipality,huehuetenango
+huehuetenango-san-sebastian-huehuetenango,San Sebastián Huehuetenango,municipality,huehuetenango
+huehuetenango-tectitan,Tectitán,municipality,huehuetenango
+huehuetenango-concepcion-huista,Concepción Huista,municipality,huehuetenango
+huehuetenango-san-juan-ixcoy,San Juan Ixcoy,municipality,huehuetenango
+huehuetenango-san-antonio-huista,San Antonio Huista,municipality,huehuetenango
+huehuetenango-san-sebastian-coatan,San Sebastián Coatán,municipality,huehuetenango
+huehuetenango-santa-cruz-barillas,Santa Cruz Barillas,municipality,huehuetenango
+huehuetenango-aguacatan,Aguacatán,municipality,huehuetenango
+huehuetenango-san-rafael-petzal,San Rafael Petzal,municipality,huehuetenango
+huehuetenango-san-gaspar-ixchil,San Gaspar Ixchil,municipality,huehuetenango
+huehuetenango-santiago-chimaltenango,Santiago Chimaltenango,municipality,huehuetenango
+huehuetenango-santa-ana-huista,Santa Ana Huista,municipality,huehuetenango
+huehuetenango-union-cantinil,Unión Cantinil,municipality,huehuetenango
+huehuetenango-petatan,Petatán,municipality,huehuetenango
+izabal-puerto-barrios,Puerto Barrios,municipality,izabal
+izabal-livingston,Livingston,municipality,izabal
+izabal-el-estor,El Estor,municipality,izabal
+izabal-morales,Morales,municipality,izabal
+izabal-los-amates,Los Amates,municipality,izabal
+jalapa-jalapa,Jalapa,municipality,jalapa
+jalapa-san-pedro-pinula,San Pedro Pinula,municipality,jalapa
+jalapa-san-luis-jilotepeque,San Luis Jilotepeque,municipality,jalapa
+jalapa-san-manuel-chaparron,San Manuel Chaparrón,municipality,jalapa
+jalapa-san-carlos-alzatate,San Carlos Alzatate,municipality,jalapa
+jalapa-monjas,Monjas,municipality,jalapa
+jalapa-mataquescuintla,Mataquescuintla,municipality,jalapa
+jutiapa-jutiapa,Jutiapa,municipality,jutiapa
+jutiapa-el-progreso,El Progreso,municipality,jutiapa
+jutiapa-santa-catarina-mita,Santa Catarina Mita,municipality,jutiapa
+jutiapa-agua-blanca,Agua Blanca,municipality,jutiapa
+jutiapa-asuncion-mita,Asunción Mita,municipality,jutiapa
+jutiapa-yupiltepeque,Yupiltepeque,municipality,jutiapa
+jutiapa-atescatempa,Atescatempa,municipality,jutiapa
+jutiapa-jerez,Jerez,municipality,jutiapa
+jutiapa-el-adelanto,El Adelanto,municipality,jutiapa
+jutiapa-zapotitlan,Zapotitlán,municipality,jutiapa
+jutiapa-comapa,Comapa,municipality,jutiapa
+jutiapa-jalpatagua,Jalpatagua,municipality,jutiapa
+jutiapa-conguaco,Conguaco,municipality,jutiapa
+jutiapa-moyuta,Moyuta,municipality,jutiapa
+jutiapa-pasaco,Pasaco,municipality,jutiapa
+jutiapa-san-jose-acatempa,San José Acatempa,municipality,jutiapa
+jutiapa-quesada,Quesada,municipality,jutiapa
+peten-flores,Flores,municipality,peten
+peten-san-jose,San José,municipality,peten
+peten-san-benito,San Benito,municipality,peten
+peten-san-andres,San Andrés,municipality,peten
+peten-la-libertad,La Libertad,municipality,peten
+peten-san-francisco,San Francisco,municipality,peten
+peten-santa-ana,Santa Ana,municipality,peten
+peten-dolores,Dolores,municipality,peten
+peten-san-luis,San Luis,municipality,peten
+peten-sayaxche,Sayaxché,municipality,peten
+peten-melchor-de-mencos,Melchor de Mencos,municipality,peten
+peten-poptun,Poptún,municipality,peten
+peten-las-cruces,Las Cruces,municipality,peten
+peten-el-chal,El Chal,municipality,peten
+quetzaltenango-quetzaltenango,Quetzaltenango,municipality,quetzaltenango
+quetzaltenango-salcaja,Salcajá,municipality,quetzaltenango
+quetzaltenango-olintepeque,Olintepeque,municipality,quetzaltenango
+quetzaltenango-san-carlos-sija,San Carlos Sija,municipality,quetzaltenango
+quetzaltenango-sibilia,Sibilia,municipality,quetzaltenango
+quetzaltenango-cabrican,Cabricán,municipality,quetzaltenango
+quetzaltenango-cajola,Cajolá,municipality,quetzaltenango
+quetzaltenango-san-miguel-siguila,San Miguel Sigüilá,municipality,quetzaltenango
+quetzaltenango-ostuncalco,Ostuncalco,municipality,quetzaltenango
+quetzaltenango-san-mateo,San Mateo,municipality,quetzaltenango
+quetzaltenango-concepcion-chiquirichapa,Concepción Chiquirichapa,municipality,quetzaltenango
+quetzaltenango-san-martin-sacatepequez,San Martín Sacatepéquez,municipality,quetzaltenango
+quetzaltenango-almolonga,Almolonga,municipality,quetzaltenango
+quetzaltenango-cantel,Cantel,municipality,quetzaltenango
+quetzaltenango-huitan,Huitán,municipality,quetzaltenango
+quetzaltenango-zunil,Zunil,municipality,quetzaltenango
+quetzaltenango-colomba,Colomba,municipality,quetzaltenango
+quetzaltenango-san-francisco-la-union,San Francisco La Unión,municipality,quetzaltenango
+quetzaltenango-el-palmar,El Palmar,municipality,quetzaltenango
+quetzaltenango-coatepeque,Coatepeque,municipality,quetzaltenango
+quetzaltenango-genova,Génova,municipality,quetzaltenango
+quetzaltenango-flores-costa-cuca,Flores Costa Cuca,municipality,quetzaltenango
+quetzaltenango-la-esperanza,La Esperanza,municipality,quetzaltenango
+quetzaltenango-palestina-de-los-altos,Palestina de Los Altos,municipality,quetzaltenango
+quiche-santa-cruz-del-quiche,Santa Cruz del Quiché,municipality,quiche
+quiche-chiche,Chiché,municipality,quiche
+quiche-chinique,Chinique,municipality,quiche
+quiche-zacualpa,Zacualpa,municipality,quiche
+quiche-chajul,Chajul,municipality,quiche
+quiche-chichicastenango,Chichicastenango,municipality,quiche
+quiche-patzite,Patzité,municipality,quiche
+quiche-san-antonio-ilotenango,San Antonio Ilotenango,municipality,quiche
+quiche-san-pedro-jocopilas,San Pedro Jocopilas,municipality,quiche
+quiche-cunen,Cunén,municipality,quiche
+quiche-san-juan-cotzal,San Juan Cotzal,municipality,quiche
+quiche-joyabaj,Joyabaj,municipality,quiche
+quiche-nebaj,Nebaj,municipality,quiche
+quiche-san-andres-sajcabaja,San Andrés Sajcabajá,municipality,quiche
+quiche-uspantan,Uspantán,municipality,quiche
+quiche-sacapulas,Sacapulas,municipality,quiche
+quiche-san-bartolome-jocotenango,San Bartolomé Jocotenango,municipality,quiche
+quiche-canilla,Canillá,municipality,quiche
+quiche-chicaman,Chicamán,municipality,quiche
+quiche-ixcan,Ixcán,municipality,quiche
+quiche-pachalum,Pachalum,municipality,quiche
+retalhuleu-retalhuleu,Retalhuleu,municipality,retalhuleu
+retalhuleu-san-sebastian,San Sebastián,municipality,retalhuleu
+retalhuleu-santa-cruz-mulua,Santa Cruz Muluá,municipality,retalhuleu
+retalhuleu-san-martin-zapotitlan,San Martín Zapotitlán,municipality,retalhuleu
+retalhuleu-san-felipe,San Felipe,municipality,retalhuleu
+retalhuleu-san-andres-villa-seca,San Andrés Villa Seca,municipality,retalhuleu
+retalhuleu-champerico,Champerico,municipality,retalhuleu
+retalhuleu-nuevo-san-carlos,Nuevo San Carlos,municipality,retalhuleu
+retalhuleu-el-asintal,El Asintal,municipality,retalhuleu
+sacatepequez-antigua-guatemala,Antigua Guatemala,municipality,sacatepequez
+sacatepequez-jocotenango,Jocotenango,municipality,sacatepequez
+sacatepequez-pastores,Pastores,municipality,sacatepequez
+sacatepequez-sumpango,Sumpango,municipality,sacatepequez
+sacatepequez-santo-domingo-xenacoj,Santo Domingo Xenacoj,municipality,sacatepequez
+sacatepequez-santiago-sacatepequez,Santiago Sacatepéquez,municipality,sacatepequez
+sacatepequez-san-bartolome-milpas-altas,San Bartolomé Milpas Altas,municipality,sacatepequez
+sacatepequez-san-lucas-sacatepequez,San Lucas Sacatepéquez,municipality,sacatepequez
+sacatepequez-santa-lucia-milpas-altas,Santa Lucía Milpas Altas,municipality,sacatepequez
+sacatepequez-magdalena-milpas-altas,Magdalena Milpas Altas,municipality,sacatepequez
+sacatepequez-santa-maria-de-jesus,Santa María de Jesús,municipality,sacatepequez
+sacatepequez-ciudad-vieja,Ciudad Vieja,municipality,sacatepequez
+sacatepequez-san-miguel-duenas,San Miguel Dueñas,municipality,sacatepequez
+sacatepequez-alotenango,Alotenango,municipality,sacatepequez
+sacatepequez-san-antonio-aguas-calientes,San Antonio Aguas Calientes,municipality,sacatepequez
+sacatepequez-santa-catarina-barahona,Santa Catarina Barahona,municipality,sacatepequez
+san-marcos-san-marcos,San Marcos,municipality,san-marcos
+san-marcos-san-pedro-sacatepequez,San Pedro Sacatepéquez,municipality,san-marcos
+san-marcos-san-antonio-sacatepequez,San Antonio Sacatepéquez,municipality,san-marcos
+san-marcos-comitancillo,Comitancillo,municipality,san-marcos
+san-marcos-san-miguel-ixtahuacan,San Miguel Ixtahuacán,municipality,san-marcos
+san-marcos-concepcion-tutuapa,Concepción Tutuapa,municipality,san-marcos
+san-marcos-tacana,Tacaná,municipality,san-marcos
+san-marcos-sibinal,Sibinal,municipality,san-marcos
+san-marcos-tajumulco,Tajumulco,municipality,san-marcos
+san-marcos-tejutla,Tejutla,municipality,san-marcos
+san-marcos-san-rafael-pie-de-la-cuesta,San Rafael Pie de la Cuesta,municipality,san-marcos
+san-marcos-nuevo-progreso,Nuevo Progreso,municipality,san-marcos
+san-marcos-el-tumbador,El Tumbador,municipality,san-marcos
+san-marcos-san-jose-el-rodeo,San José El Rodeo,municipality,san-marcos
+san-marcos-malacatan,Malacatán,municipality,san-marcos
+san-marcos-catarina,Catarina,municipality,san-marcos
+san-marcos-ayutla,Ayutla,municipality,san-marcos
+san-marcos-ocos,Ocós,municipality,san-marcos
+san-marcos-san-pablo,San Pablo,municipality,san-marcos
+san-marcos-el-quetzal,El Quetzal,municipality,san-marcos
+san-marcos-la-reforma,La Reforma,municipality,san-marcos
+san-marcos-pajapita,Pajapita,municipality,san-marcos
+san-marcos-ixchiguan,Ixchiguán,municipality,san-marcos
+san-marcos-san-jose-ojetenam,San José Ojetenam,municipality,san-marcos
+san-marcos-san-cristobal-cucho,San Cristóbal Cucho,municipality,san-marcos
+san-marcos-sipacapa,Sipacapa,municipality,san-marcos
+san-marcos-esquipulas-palo-gordo,Esquipulas Palo Gordo,municipality,san-marcos
+san-marcos-rio-blanco,Río Blanco,municipality,san-marcos
+san-marcos-san-lorenzo,San Lorenzo,municipality,san-marcos
+san-marcos-la-blanca,La Blanca,municipality,san-marcos
+santa-rosa-cuilapa,Cuilapa,municipality,santa-rosa
+santa-rosa-barberena,Barberena,municipality,santa-rosa
+santa-rosa-santa-rosa-de-lima,Santa Rosa de Lima,municipality,santa-rosa
+santa-rosa-casillas,Casillas,municipality,santa-rosa
+santa-rosa-san-rafael-las-flores,San Rafael Las Flores,municipality,santa-rosa
+santa-rosa-oratorio,Oratorio,municipality,santa-rosa
+santa-rosa-san-juan-tecuaco,San Juan Tecuaco,municipality,santa-rosa
+santa-rosa-chiquimulilla,Chiquimulilla,municipality,santa-rosa
+santa-rosa-taxisco,Taxisco,municipality,santa-rosa
+santa-rosa-santa-maria-ixhuatan,Santa María Ixhuatán,municipality,santa-rosa
+santa-rosa-guazacapan,Guazacapán,municipality,santa-rosa
+santa-rosa-santa-cruz-naranjo,Santa Cruz Naranjo,municipality,santa-rosa
+santa-rosa-pueblo-nuevo-vinas,Pueblo Nuevo Viñas,municipality,santa-rosa
+santa-rosa-nueva-santa-rosa,Nueva Santa Rosa,municipality,santa-rosa
+solola-solola,Sololá,municipality,solola
+solola-san-jose-chacaya,San José Chacayá,municipality,solola
+solola-santa-maria-visitacion,Santa María Visitación,municipality,solola
+solola-santa-lucia-utatlan,Santa Lucía Utatlán,municipality,solola
+solola-nahuala,Nahualá,municipality,solola
+solola-santa-catarina-ixtahuacan,Santa Catarina Ixtahuacán,municipality,solola
+solola-santa-clara-la-laguna,Santa Clara La Laguna,municipality,solola
+solola-concepcion,Concepción,municipality,solola
+solola-san-andres-semetabaj,San Andrés Semetabaj,municipality,solola
+solola-panajachel,Panajachel,municipality,solola
+solola-santa-catarina-palopo,Santa Catarina Palopó,municipality,solola
+solola-san-antonio-palopo,San Antonio Palopó,municipality,solola
+solola-san-lucas-toliman,San Lucas Tolimán,municipality,solola
+solola-santa-cruz-la-laguna,Santa Cruz La Laguna,municipality,solola
+solola-san-pablo-la-laguna,San Pablo La Laguna,municipality,solola
+solola-san-marcos-la-laguna,San Marcos La Laguna,municipality,solola
+solola-san-juan-la-laguna,San Juan La Laguna,municipality,solola
+solola-san-pedro-la-laguna,San Pedro La Laguna,municipality,solola
+solola-santiago-atitlan,Santiago Atitlán,municipality,solola
+suchitepequez-mazatenango,Mazatenango,municipality,suchitepequez
+suchitepequez-cuyotenango,Cuyotenango,municipality,suchitepequez
+suchitepequez-san-francisco-zapotitlan,San Francisco Zapotitlán,municipality,suchitepequez
+suchitepequez-san-bernardino,San Bernardino,municipality,suchitepequez
+suchitepequez-san-jose-el-idolo,San José El Ídolo,municipality,suchitepequez
+suchitepequez-santo-domingo-suchitepequez,Santo Domingo Suchitepéquez,municipality,suchitepequez
+suchitepequez-san-lorenzo,San Lorenzo,municipality,suchitepequez
+suchitepequez-samayac,Samayac,municipality,suchitepequez
+suchitepequez-san-pablo-jocopilas,San Pablo Jocopilas,municipality,suchitepequez
+suchitepequez-san-antonio-suchitepequez,San Antonio Suchitepéquez,municipality,suchitepequez
+suchitepequez-san-miguel-panan,San Miguel Panán,municipality,suchitepequez
+suchitepequez-san-gabriel,San Gabriel,municipality,suchitepequez
+suchitepequez-chicacao,Chicacao,municipality,suchitepequez
+suchitepequez-patulul,Patulul,municipality,suchitepequez
+suchitepequez-santa-barbara,Santa Bárbara,municipality,suchitepequez
+suchitepequez-san-juan-bautista,San Juan Bautista,municipality,suchitepequez
+suchitepequez-santo-tomas-la-union,Santo Tomás La Unión,municipality,suchitepequez
+suchitepequez-zunilito,Zunilito,municipality,suchitepequez
+suchitepequez-pueblo-nuevo,Pueblo Nuevo,municipality,suchitepequez
+suchitepequez-rio-bravo,Río Bravo,municipality,suchitepequez
+suchitepequez-san-jose-la-maquina,San José La Máquina,municipality,suchitepequez
+totonicapan-totonicapan,Totonicapán,municipality,totonicapan
+totonicapan-san-cristobal-totonicapan,San Cristóbal Totonicapán,municipality,totonicapan
+totonicapan-san-francisco-el-alto,San Francisco El Alto,municipality,totonicapan
+totonicapan-san-andres-xecul,San Andrés Xecul,municipality,totonicapan
+totonicapan-momostenango,Momostenango,municipality,totonicapan
+totonicapan-santa-maria-chiquimula,Santa María Chiquimula,municipality,totonicapan
+totonicapan-santa-lucia-la-reforma,Santa Lucía La Reforma,municipality,totonicapan
+totonicapan-san-bartolo,San Bartolo,municipality,totonicapan
+zacapa-zacapa,Zacapa,municipality,zacapa
+zacapa-estanzuela,Estanzuela,municipality,zacapa
+zacapa-rio-hondo,Río Hondo,municipality,zacapa
+zacapa-gualan,Gualán,municipality,zacapa
+zacapa-teculutan,Teculután,municipality,zacapa
+zacapa-usumatlan,Usumatlán,municipality,zacapa
+zacapa-cabanas,Cabañas,municipality,zacapa
+zacapa-san-diego,San Diego,municipality,zacapa
+zacapa-la-union,La Unión,municipality,zacapa
+zacapa-huite,Huité,municipality,zacapa
+zacapa-san-jorge,San Jorge,municipality,zacapa

@@ -1,0 +1,8 @@
+from,to,type,entityName,defaultValue
+productCode,productCode,DIRECT,,
+name,fullProductName,DIRECT,,
+packRoundingThreshold,packRoundingThreshold,DIRECT,,
+packSize,netContent,DIRECT,,
+roundToZero,roundToZero,DIRECT,,
+dispensableObject,dispensable,TO_OBJECT,,
+productCode,programs,TO_ARRAY_FROM_FILE_BY_CODE,ProgramOrderables.csv,

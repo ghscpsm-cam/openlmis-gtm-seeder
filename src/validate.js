@@ -54,7 +54,9 @@ export function validateSet(dataDir) {
       const missing = required.filter(c => !headers.includes(c));
       if (missing.length) errors.push(`Columnas del mapping ausentes en el CSV: ${missing.join(', ')}`);
 
-      const uniqueBy = def?.uniqueBy || (headers.includes('code') ? 'code' : null);
+      const uniqueBy = def && Object.prototype.hasOwnProperty.call(def, 'uniqueBy')
+        ? def.uniqueBy
+        : (headers.includes('code') ? 'code' : null);
       if (uniqueBy && headers.includes(uniqueBy)) {
         const seen = new Map();
         records.forEach((r, idx) => {

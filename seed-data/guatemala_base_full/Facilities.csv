@@ -1,0 +1,11 @@
+code,name,description,type,geographicZone,active,enabled,goLiveDate,isSdp
+BCA00001,Bodega Central Departamento de Almacén,Bodega Central Departamento de Almacén Dirección Administrativa,bada_adm,gtm,true,true,2026-01-01,false
+BCB00001,Bodega Central DABMA,"Bodega central Departamento de Almacenaje de Biológicos, Medicamentos y Afines",bod_cen,gtm,true,true,2026-01-01,false
+BCM00002,Bodega Central de Medicamentos,Bodega Central de Medicamentos,bod_cen,gtm,true,true,2026-01-01,false
+BCS00003,Bodega Central de Suministros,Bodega Central de Suministros,bod_cen,gtm,true,true,2026-01-01,false
+BCD00004,Bodega Central de Donaciones,Bodega Central de Donaciones,bod_cen,gtm,true,true,2026-01-01,false
+BDAV00001,DDRISS Alta Verapaz,Bodega DDRISS Alta Verapaz,bod_ddriss,alta-verapaz,true,true,2026-01-01,true
+BDBV00002,DDRISS Baja Verapaz,Bodega DDRISS Baja Verapaz,bod_ddriss,baja-verapaz,true,true,2026-01-01,true
+BDCM00003,DDRISS Chimaltenango,Bodega DDRISS Chimaltenango,bod_ddriss,chimaltenango,true,true,2026-01-01,true
+BDCQ00004,DDRISS Chiquimula,Bodega DDRISS Chiquimula,bod_ddriss,chiquimula,true,true,2026-01-01,true
+BDEP0005,DDRISS El Progreso,Bodega DDRISS El Progreso,bod_ddriss,el-progreso,true,true,2026-01-01,true

@@ -1,0 +1,3 @@
+name,reasonCategory,reasonType,isFreeTextAllowed
+Ajuste Negativo,ADJUSTMENT,DEBIT,true
+Ajuste Positivo,ADJUSTMENT,CREDIT,true

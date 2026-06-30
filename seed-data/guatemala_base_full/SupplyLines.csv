@@ -1,0 +1,13 @@
+supervisoryNode,description,program,supplyingFacility
+SN-bodega-central-dabma,SN-bodega-central-dabma,inm,BCA00001
+SN-bodega-central-de-medicamentos,SN-bodega-central-de-medicamentos,inm,BCA00001
+SN-bodega-central-de-suministros,SN-bodega-central-de-suministros,inm,BCA00001
+SN-bodega-central-de-donaciones,SN-bodega-central-de-donaciones,inm,BCA00001
+SN-ddriss-alta-verapaz,SN-ddriss-alta-verapaz,inm,BCB00001
+SN-ddriss-baja-verapaz,SN-ddriss-baja-verapaz,inm,BCB00001
+SN-ddriss-chimaltenango,SN-ddriss-chimaltenango,inm,BCB00001
+SN-ddriss-chiquimula,SN-ddriss-chiquimula,inm,BCB00001
+SN-ddriss-el-progreso,SN-ddriss-el-progreso,inm,BCB00001
+SN-bodega-central-dabma,SN-bodega-central-dabma,vih,BCA00001
+SN-bodega-central-de-medicamentos,SN-bodega-central-de-medicamentos,vih,BCA00001
+SN-bodega-central-de-suministros,SN-bodega-central-de-suministros,vih,BCA00001

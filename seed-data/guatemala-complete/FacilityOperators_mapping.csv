@@ -1,0 +1,4 @@
+from,to,type,entityName,defaultValue
+code,code,DIRECT,,
+text,text,DIRECT,,
+displayOrder,displayOrder,DIRECT,,

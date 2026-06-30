@@ -1,0 +1,6 @@
+from,to,type,entityName,defaultValue
+facility,facility,TO_OBJECT_BY_CODE,Facility,
+program,program,TO_OBJECT_BY_CODE,Program,
+active,active,DIRECT,,
+startDate,startDate,DIRECT_DATE,,
+locallyFulfilled,locallyFulfilled,DIRECT,,

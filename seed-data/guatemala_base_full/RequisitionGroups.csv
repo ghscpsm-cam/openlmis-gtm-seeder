@@ -1,0 +1,3 @@
+code,name,description,supervisoryNode,memberFacilities,requisitionGroupProgramSchedules,active
+RG-Central,NivelCentral,Bodegas del nivel central,SN-departamento-de-almacen,"[BCB00001,BCM00002,BCS00003,BCD00004]","[GR-inm1,GR-petv5,GR-san7,GR-sr4,GR-tub3,GR-vih2,GR-zoo6]",true
+RG-DDRISS,DDRISS,Todas las DDRISS del MSPAS,SN-bodega-central-dabma,"[BDAV00001,BDBV00002,BDCM00003,BDCQ00004,BDEP0005]","[GR-inm1,GR-petv5,GR-san7,GR-sr4,GR-tub3,GR-vih2,GR-zoo6]",true

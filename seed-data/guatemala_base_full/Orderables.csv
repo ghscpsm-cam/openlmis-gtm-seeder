@@ -1,0 +1,11 @@
+productCode,name,packRoundingThreshold,packSize,roundToZero,dispensable,dispensableObject,dispensableObject
+TX0849350101,"Vacuna contra la varicela pediátrica,1 dosis (unidosis), polvo liofilizado, suspensión inyectable, intramuscular",0,1,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+TX0848430101,"Vacuna Hexavalente, 1 dosis (unidosis), suspensión inyectable, intramuscular",0,1,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0001760101,"Abacavir + Lamivudina, Tableta dispersable, 120mg + 60mg, Frasco 240 tabletas",0,240,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0002260101,"Abacavir Sulfato, Jarabe, 20mg/mL, Frasco 240 mL",0,1,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0002460101,"Abacavir Sulfato, Solucion oral, 20mg/mL, Frasco 240 mL",0,1,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0002650101,"Abacavir Sulfato, Tableta recubierta, 300mg, Blister",0,10,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0002650102,"Abacavir Sulfato, Tableta recubierta, 300mg, Frasco 60 tabletas recubiertas",0,60,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0002780101,"Abacavir Sulfato, Tableta dispersable, 60mg, Frasco 60 tabletas dispersables",0,60,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0001610101,"Abacavir/Lamivudina, Tableta, 600mg/300mg, Frasco 30 tabletas",0,30,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
+MX0001650101,"Abacavir/Lamivudina, Tableta recubierta, 600mg/300mg, Frasco 30 tabletas recubiertas",0,30,false,true,"dispensingUnit:Unidad,displayUnit:Unidad","dispensingUnit:Unidad,displayUnit:Unidad"
