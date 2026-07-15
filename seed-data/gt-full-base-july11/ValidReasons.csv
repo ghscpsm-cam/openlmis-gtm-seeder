@@ -1,0 +1,16 @@
+program,facilityType,reason,hidden
+inm,bada_adm,Ajuste Negativo,false
+inm,bada_adm,Ajuste Positivo,false
+inm,bod_cen,Ajuste Negativo,false
+inm,bod_cen,Ajuste Positivo,false
+inm,bod_ddriss,Ajuste Negativo,false
+inm,bod_ddriss,Ajuste Positivo,false
+inm,bod_hosp,Ajuste Negativo,false
+inm,bod_hosp,Ajuste Positivo,false
+inm,bod_dist,Ajuste Negativo,false
+inm,bod_dist,Ajuste Positivo,false
+inm,far_hosp,Ajuste Negativo,false
+inm,far_hosp,Ajuste Positivo,false
+vih,bada_adm,Ajuste Negativo,false
+vih,bada_adm,Ajuste Positivo,false
+vih,bod_cen,Ajuste Negativo,false

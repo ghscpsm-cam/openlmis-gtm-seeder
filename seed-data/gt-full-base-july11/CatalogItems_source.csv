@@ -1,0 +1,16 @@
+orderableCode,primaryName,productForm,productGroup,dosageUnits,dispensingUnits,dosesPerDispensingUnit,orderableDisplayCategory,packSize,active,fullSupply,tracer,displayOrder
+TX0849350101,"Vacuna contra la varicela pediátrica,1 dosis (unidosis), polvo liofilizado, suspensión inyectable, intramuscular",Solucion inyectable,Vacuna varicela,Unidad,Vial,1,vac,1,true,true,false,1
+TX0848430101,"Vacuna Hexavalente, 1 dosis (unidosis), suspensión inyectable, intramuscular",Solucion inyectable,Vacuna hexavalente,Unidad,Vial,1,vac,1,true,true,false,2
+MX0001760101,"Abacavir + Lamivudina, Tableta dispersable, 120mg + 60mg, Frasco 240 tabletas",Tableta dispersable,Abacavir + Lamivudina,Tableta,Frasco,240,med,240,true,true,true,3
+MX0002260101,"Abacavir Sulfato, Jarabe, 20mg/mL, Frasco 240 mL",Jarabe,Abacavir Sulfato,Unidad,Frasco,1,med,1,true,true,true,4
+MX0002460101,"Abacavir Sulfato, Solucion oral, 20mg/mL, Frasco 240 mL",Solucion oral,Abacavir Sulfato,Unidad,Frasco,1,med,1,true,true,true,5
+MX0002650101,"Abacavir Sulfato, Tableta recubierta, 300mg, Blister",Tableta recubierta,Abacavir Sulfato,Tableta,Blister,10,med,10,true,true,true,6
+MX0002650102,"Abacavir Sulfato, Tableta recubierta, 300mg, Frasco 60 tabletas recubiertas",Tableta recubierta,Abacavir Sulfato,Tableta,Frasco,60,med,60,true,true,true,7
+MX0002780101,"Abacavir Sulfato, Tableta dispersable, 60mg, Frasco 60 tabletas dispersables",Tableta dispersable,Abacavir Sulfato,Tableta,Frasco,60,med,60,true,true,true,8
+MX0001610101,"Abacavir/Lamivudina, Tableta, 600mg/300mg, Frasco 30 tabletas",Tableta,Abacavir/Lamivudina,Tableta,Frasco,30,med,30,true,true,true,9
+MX0001650101,"Abacavir/Lamivudina, Tableta recubierta, 600mg/300mg, Frasco 30 tabletas recubiertas",Tableta recubierta,Abacavir/Lamivudina,Tableta,Frasco,30,med,30,true,true,true,10
+MX0001780101,"Abacavir/Lamivudina, Tableta dispersable, 120mg/60mg, Frasco 240 tabletas",Tableta dispersable,Abacavir/Lamivudina,Tableta,Frasco,240,med,240,true,true,true,11
+MX0001780102,"Abacavir/Lamivudina, Tableta dispersable, 120mg/60mg, Frasco 60 tabletas dispersables",Tableta dispersable,Abacavir/Lamivudina,Tableta,Frasco,60,med,60,true,true,true,12
+MX0001780103,"Abacavir/Lamivudina, Tableta dispersable, 120mg/60mg, Frasco de 30 tabletas dispersables",Tableta dispersable,Abacavir/Lamivudina,Tableta,Frasco,30,med,30,true,true,true,13
+MX1010110101,"Abemaciclib, Comprimido recubierto, 150mg, Blister",Comprimido recubierto,Abemaciclib,Comprimido,Blister,10,med,10,true,true,false,14
+MX1010110201,"Abemaciclib, Comprimido recubierto, 100mg, Blister",Comprimido recubierto,Abemaciclib,Comprimido,Blister,10,med,10,true,true,false,15

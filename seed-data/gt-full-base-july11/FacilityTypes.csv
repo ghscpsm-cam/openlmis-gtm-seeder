@@ -1,0 +1,8 @@
+code,name,description,displayOrder,active
+bada_adm,Bodega Administrativa Departamento de Almacén,Bodega Administrativa Central (nivel nacional),1,TRUE
+bod_cen,Bodega Central,Bodega Central (nivel nacional),2,TRUE
+bod_ddriss,Bodega DDRISS,Bodega de DDRISS (nivel departamental),3,TRUE
+bod_hosp,Bodega Hospital,Bodega de Hospital (nivel departamental),4,TRUE
+bod_dist,Bodega Distrito,Bodega de Distrito (nivel municipal),5,TRUE
+far_hosp,Farmacia Satélite Hospital,Farmacia Satélite de Hospital (nivel municipal),6,TRUE
+pro_nac,Programa Nacional,Programa Nacional (lógico),7,TRUE

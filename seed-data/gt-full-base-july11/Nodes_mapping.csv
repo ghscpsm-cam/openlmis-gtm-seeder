@@ -1,0 +1,3 @@
+from,to,type,entityName,defaultValue
+referenceId,referenceId,DIRECT,,
+isRefDataFacility,isRefDataFacility,DIRECT,,

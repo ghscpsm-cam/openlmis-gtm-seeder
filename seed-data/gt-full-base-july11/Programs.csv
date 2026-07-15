@@ -1,0 +1,8 @@
+code,name,description,active,periodSkippable,showNonFullSupplyTab,enableDatePhysicalStockCountCompleted,skipAuthorization
+inm,Programa de Inmunizaciones,Programa de Inmunizaciones,TRUE,TRUE,TRUE,FALSE,TRUE
+vih,"Programa Nacional de Prevención y Control de ITS, VIH y Sida","Programa Nacional de Prevención y Control de ITS, VIH y Sida",TRUE,TRUE,TRUE,FALSE,TRUE
+tub,Programa Nacional de Tuberculosis,Programa Nacional de Tuberculosis,TRUE,TRUE,TRUE,FALSE,TRUE
+sr,Programa Nacional de Salud Reproductiva,Programa Nacional de Salud Reproductiva,TRUE,TRUE,TRUE,FALSE,TRUE
+petv,Programa de Enfermedades Transmitidas por Vectores,Programa de Enfermedades Transmitidas por Vectores,TRUE,TRUE,TRUE,FALSE,TRUE
+zoo,Programa de Zoonosis,Programa de Zoonosis,TRUE,TRUE,TRUE,FALSE,TRUE
+san,Programa de Seguridad Alimentaria y Nutricional,Programa de Seguridad Alimentaria y Nutricional,TRUE,TRUE,TRUE,FALSE,TRUE

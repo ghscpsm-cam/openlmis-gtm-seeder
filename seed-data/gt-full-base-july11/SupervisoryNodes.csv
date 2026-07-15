@@ -1,0 +1,16 @@
+code,facility,name,description,parentNode,childNodes
+SN-departamento-de-almacen,BCA00001,Departamento de Almacén,Departamento de Almacén,,"[SN-dabma-ddriss, SN-dabma-hosp]"
+SN-inm-ddriss,PROINMDDRISS,Programa de Inmunizaciones DDRISS,Programa de Inmunizaciones DDRISS,,SN-ddriss-inm-alta-verapaz
+SN-ddriss-inm-alta-verapaz,BDAV00001,DDRISS Alta Verapaz Inmunizaciones,DDRISS Alta Verapaz Inmunizaciones,SN-inm-ddriss,"[SN-inm-distrito-coban, SN-inm-distrito-san-pedro-carcha]"
+SN-inm-distrito-coban,BDIAV00001,Distrito Cobán Inmunizaciones,Distrito Cobán Inmunizaciones,SN-ddriss-inm-alta-verapaz,
+SN-inm-distrito-san-pedro-carcha,BDIAV00002,Distrito San Pedro Carchá Inmunizaciones,Distrito San Pedro Carchá Inmunizaciones,SN-ddriss-inm-alta-verapaz,
+SN-inm-hosp,PROINMHOSP,Programa de Inmunizaciones Hospitales,Programa de Inmunizaciones Hospitales,,"[SN-inm-hosp-general-san-juan-de-dios, SN-inm-hosp-roosevelt]"
+SN-inm-hosp-general-san-juan-de-dios,BHGSD00001,Hospital General San Juan de Dios Inmunizaciones,Hospital General San Juan de Dios Inmunizaciones,SN-inm-hosp,"[SN-inm-far-hosp-general-san-juan-de-dios, SN-inm-far-uai-hosp-general-san-juan-de-dios]"
+SN-inm-far-hosp-general-san-juan-de-dios,FAHOS00001,Farmacia Satélite Interna Hospital General San Juan de Dios Inmunizaciones,Farmacia Satélite Interna Hospital General San Juan de Dios Inmunizaciones,SN-inm-hosp-general-san-juan-de-dios,
+SN-inm-far-uai-hosp-general-san-juan-de-dios,FUHOS00001,Farmacia Satélite UAI Hospital General San Juan de Dios Inmunizaciones,Farmacia Satélite UAI Hospital General San Juan de Dios Inmunizaciones,SN-inm-hosp-general-san-juan-de-dios,
+SN-inm-hosp-roosevelt,BHROO00002,Hospital Roosevelt Inmunizaciones,Hospital Roosevelt Inmunizaciones,SN-inm-hosp,"[SN-inm-far-hosp-roosevelt, SN-inm-far-uai-hosp-roosevelt]"
+SN-inm-far-hosp-roosevelt,FAHOS00002,Farmacia Satélite Interna Hospital Roosevelt Inmunizaciones,Farmacia Satélite Interna Hospital Roosevelt Inmunizaciones,SN-inm-hosp-roosevelt,
+SN-inm-far-uai-hosp-roosevelt,FUHOS00002,Farmacia Satélite UAI Hospital Roosevelt Inmunizaciones,Farmacia Satélite UAI Hospital Roosevelt Inmunizaciones,SN-inm-hosp-roosevelt,
+SN-dabma-ddriss,BCB00001,DABMA suministra a DDRISS,DABMA suministra a DDRISS,SN-departamento-de-almacen,
+SN-dabma-hosp,BCB00001,DABMA suministra a Hospitales,DABMA suministra a Hospitales,SN-departamento-de-almacen,SN-dabma-hosp-general-san-juan-de-dios
+SN-dabma-hosp-general-san-juan-de-dios,BHGSD00001,Hospital General San Juan de Dios DABMA,Hospital General San Juan de Dios DABMA,SN-dabma-hosp,

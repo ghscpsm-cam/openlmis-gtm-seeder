@@ -1,0 +1,5 @@
+supervisoryNode,description,program,supplyingFacility
+SN-departamento-de-almacen,Departamento de Almacén,inm,BCA00001
+SN-dabma-ddriss,Bodega DABMA a DDRISS,inm,BCB00001
+SN-dabma-hosp,Bodega DABMA a Hospitales,inm,BCB00001
+SN-dabma-hosp-general-san-juan-de-dios,Bodega DABMA Hospital General San Juan de Dios a Farmacias,inm,BHGSD00001

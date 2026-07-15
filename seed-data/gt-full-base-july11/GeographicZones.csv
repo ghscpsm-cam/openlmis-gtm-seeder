@@ -1,0 +1,6 @@
+code,name,level,parent,catchementpopulation,latitude,longitude
+gtm,Guatemala,country,,,,
+alta-verapaz,Alta Verapaz,department,gtm,,,
+alta-verapaz-coban,Cobán,municipality,alta-verapaz,,,
+guatemala,Guatemala,department,gtm,,,
+alta-verapaz-san-pedro-carcha,San Pedro Carchá,municipality,alta-verapaz,,,

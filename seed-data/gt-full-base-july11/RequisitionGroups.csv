@@ -1,0 +1,7 @@
+code,name,description,supervisoryNode,memberFacilities,requisitionGroupProgramSchedules,active
+RG-central,Bodegas del nivel central,Bodegas del nivel central,SN-departamento-de-almacen,"[BCB00001, BCM00002, BCS00003]","[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE
+RG-ddriss-inm,DDRISS - Inmunizaciones,DDRISS que almacenan productos de Inmunizaciones,SN-inm-ddriss,BDAV00001,"[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE
+RG-ddriss-inm-alta-verapaz,Distritos DDRISS Alta Verapaz - Inmunizaciones,Distritos DDRISS Alta Verapaz que almacena productos de Inmunizaciones,SN-ddriss-inm-alta-verapaz,"[BDIAV00001, BDIAV00002]","[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE
+RG-hospitales-inm,Hospitales - Inmunizaciones,Hospitales que almacenan productos de Inmunizaciones,SN-inm-hosp,"[BHGSD00001, BHROO00002]","[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE
+RG-hosp-inm-general-san-juan-de-dios,Farmacias HGSJDD - Inmunizaciones,Farmacias Hospital General San Juan de Dios - Inmunizaciones,SN-inm-hosp-general-san-juan-de-dios,"[FAHOS00001, FUHOS00001]","[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE
+RG-hosp-inm-roosevelt,Farmacias Hospital Roosevelt - Inmunizaciones,Farmacias Hospital Roosevelt que almacena productos de Inmunizaciones,SN-inm-hosp-roosevelt,"[FAHOS00002, FUHOS00002]","[GR-inm1, GR-vih2, GR-tub3, GR-sr4, GR-petv5, GR-zoo6, GR-san7]",TRUE

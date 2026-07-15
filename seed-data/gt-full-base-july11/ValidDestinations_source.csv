@@ -1,0 +1,16 @@
+program,facilityType,destination
+inm,bada_adm,BCB00001
+inm,bada_adm,BCM00002
+inm,bada_adm,BCS00003
+inm,bod_cen,BDAV00001
+inm,bod_cen,BHGSD00001
+inm,bod_cen,BHROO00002
+inm,bod_ddriss,BDIAV00001
+inm,bod_ddriss,BDIAV00002
+inm,bod_hosp,FAHOS00001
+inm,bod_hosp,FAHOS00002
+inm,bod_hosp,FUHOS00001
+inm,bod_hosp,FUHOS00002
+vih,bada_adm,BCB00001
+vih,bada_adm,BCM00002
+vih,bada_adm,BCS00003

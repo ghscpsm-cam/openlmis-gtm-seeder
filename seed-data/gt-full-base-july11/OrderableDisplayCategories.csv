@@ -1,0 +1,5 @@
+code,displayName,displayOrder
+vac,Vacunas,1
+med,Medicamentos,2
+meq,Médico Quirúrgicos,3
+lab,Laboratorio,4
